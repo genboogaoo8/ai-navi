@@ -171,8 +171,9 @@ main.article .note{font-size:.8rem;color:var(--sub);line-height:1.7}
 .qa .q,.qa .a{display:grid;grid-template-columns:28px 1fr;gap:10px;margin:0;padding:12px 14px}
 .qa .q{font-weight:800;background:var(--surface-2)}
 .qa .a{color:var(--ink)}
-.qa .q > span,.qa .a > span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:900;font-size:.85rem;color:var(--badge-ink);background:var(--q-bg)}
-.qa .a > span{background:var(--a-bg)}
+.qa .q > span:first-child,.qa .a > span:first-child{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:900;font-size:.85rem;color:var(--badge-ink);background:var(--q-bg)}
+.qa .a > span:first-child{background:var(--a-bg)}
+.qa .t{display:block;width:auto;height:auto;border-radius:0;background:none;color:inherit;font-weight:inherit;font-size:inherit;min-width:0}
 .policy{background:var(--surface-2);border-radius:12px;padding:14px 16px;font-size:.84rem;color:var(--sub);margin:22px 0 0}
 .policy b{color:var(--ink)}
 .related{margin:8px 0 0}
