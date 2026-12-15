@@ -662,4 +662,64 @@ ARTICLES = [
 <p><strong>Q. Copilotは無料でも使えますか？</strong><br>A. はい。サブスクリプションがなくてもCopilotのチャットなどは無料で使えます（制限あり）。有料のMicrosoft 365プランにすると利用枠が上がります。</p>
 """ + RELATED,
 },
+{
+"id": "chatgpt-skydive",
+"cat": "話題のAIエージェント",
+"title": "ChatGPTの新機能Skydiveとは？音声でMacを操作｜使い方・週5〜25時間の利用枠と対象プラン",
+"desc": "OpenAIが2026年12月14日に発表したSkydiveを公式発表で解説。ChatGPTデスクトップアプリ（macOS）で音声や文字で指示するとAIが画面を見てクリック・入力・アプリ移動をリアルタイム実行。応答速度は従来のコンピュータ操作の17倍、対象はPro（EEA・英国・スイスを除く）とBusiness Premium、利用枠は週5〜25時間を表でまとめます。",
+"body": """
+<p>OpenAIは2026年12月14日、ChatGPTデスクトップアプリ（macOS）の新しいインターフェース<strong>「Skydive」</strong>を発表しました。音声または文字で指示すると、<strong>AIが画面を見ながらクリック・入力・アプリ間の移動をリアルタイムに行ってくれる</strong>機能です。この記事では、OpenAI公式発表「Meet Skydive」（2026年12月15日確認）で確認できた内容だけをまとめます。</p>
+<h2>結論：Skydiveは誰が・いくらで使える？</h2>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>発表日</td><td>2026年12月14日</td></tr>
+<tr><td>使える場所</td><td>ChatGPTデスクトップアプリ（macOS）</td></tr>
+<tr><td>対象プラン</td><td>Proユーザー（EEA・英国・スイスを除く全地域）と、Business Premiumユーザー（全世界）</td></tr>
+<tr><td>無料プラン</td><td>公式発表の対象には含まれていません</td></tr>
+<tr><td>Windows版</td><td>「近日対応予定」。具体的な日付は公式未発表</td></tr>
+<tr><td>追加料金</td><td>なし。既存のChatGPTとCodexの利用枠から消費されます</td></tr>
+<tr><td>利用できる時間の目安</td><td>全枠をSkydiveに使った場合、週5〜25時間（プランと速度により異なる）</td></tr>
+<tr><td>速さ</td><td>応答時間は従来のコンピュータ操作と比べてDefault tierで17倍、Fastest tierで26倍</td></tr>
+</table>
+<p class="note">※EEA・英国・スイスのProユーザー向けの提供も「近日対応予定」とされていますが、具体的な日付は公式未発表です。</p>
+<h2>Skydiveで何ができる？</h2>
+<p>Skydiveでは、話しかけたり文字を入力したりするだけで、AIが<strong>あなたのMacの画面を見て、クリック・文字入力・アプリの切り替えを実際に行います</strong>。操作はリアルタイムで進むので、作業の様子を見ながら「そこじゃなくて右のボタン」のようにフィードバックしたり、途中で方向転換したりできます。</p>
+<p>また、画面の上に<strong>文字・描画・注釈を重ねて表示</strong>することもできます。公式発表では、写真編集ツールでレイヤーマスクをどこでクリックすればよいかを丸で囲んで示し、使い方を教える例が紹介されています。AIに作業を任せるだけでなく、操作を教えてもらう使い方もできるのがポイントです。</p>
+<h2>なぜ速い？従来のコンピュータ操作との比較</h2>
+<p>これまでのChatGPTのコンピュータ操作は、<strong>スクリーンショットを撮ってモデルに送り、次の操作を決める</strong>というループで動いていました。Skydiveでは、デスクトップ全体のライブ映像をモデルへストリーミングし、音声も音声トークンとして直接モデルに入ります。基盤はGPT-6モデルファミリーで、コンピュータ操作にはGPT-6.1 Terraが使われています。</p>
+<table>
+<tr><th></th><th>従来のコンピュータ操作</th><th>Skydive</th></tr>
+<tr><td>画面の伝え方</td><td>スクリーンショットを撮って送るループ</td><td>デスクトップ全体のライブ映像をストリーミング</td></tr>
+<tr><td>音声の扱い</td><td>—</td><td>音声トークンとして直接モデルに入力</td></tr>
+<tr><td>応答時間</td><td>基準（GPT-6.1 TerraのFast tier）</td><td>Default tierで17倍、Fastest tierで26倍速い</td></tr>
+<tr><td>OSWorld 2.1（1タスク平均）</td><td>約11分</td><td>約2分（精度は同程度）</td></tr>
+</table>
+<p>公式発表では、全体として従来のChatGPTのコンピュータ操作より10倍超速いとされています。比較は同じモデル（GPT-6.1 Terra）を従来方式のFast tierで使った場合との比較です。参考値として、OSWorld 2.1のタスクを人間がこなすと平均1タスク1.6時間かかるとも示されています。</p>
+<p>ただし、アプリやWebサイトの応答を待つ時間は人間と同じなので、<strong>読み込みが遅いページでは速さが制限されます</strong>。一部のアプリは操作速度に上限を設けている場合もあります。</p>
+<h2>Skydiveの使い方（開始・停止の手順）</h2>
+<p>1. <strong>初めて開始する</strong>：ChatGPTデスクトップアプリの左下、プロフィールの右にある新しいアイコンをクリックします<br>2. <strong>2回目以降</strong>：アプリ内のアイコン、Dockのアイコン、キーボードショートカットのどれからでも開始できます<br>3. <strong>指示する</strong>：音声または文字でやりたいことを伝え、画面上の操作を見ながら必要に応じてフィードバックします<br>4. <strong>停止する</strong>：画面上の停止ボタン、Escapeキーを2回、または開始と同じキーボードショートカットで止められます</p>
+<p>操作中にマウスを動かすと<strong>ユーザーの入力が優先</strong>され、いつでも操作を取り戻せます。</p>
+<h2>利用枠：週に何時間使える？（プラン別の表）</h2>
+<p>Skydive自体に追加料金はなく、既存のChatGPTとCodexの利用枠から消費されます。全枠をSkydiveに使った場合の、週あたりの利用可能時間は次のとおりです。</p>
+<table>
+<tr><th>プラン</th><th>月額（米国価格）</th><th>Skydiveの利用可能時間（週あたり）</th></tr>
+<tr><td>Pro 100</td><td>月100ドル</td><td>週5時間</td></tr>
+<tr><td>Pro 200</td><td>月200ドル</td><td>週10時間</td></tr>
+<tr><td>Pro 500（Default）</td><td>月500ドル</td><td>週25時間</td></tr>
+<tr><td>Pro 500（Fastest）</td><td>月500ドル</td><td>週2.7時間</td></tr>
+<tr><td>Business Premium</td><td>—</td><td>週5時間</td></tr>
+</table>
+<p class="note">※起動時は全員Default速度で、FastestはPro 500のみで使えます。日本円価格は公式未公表です。ChatGPTのプラン全体については<a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方と料金プラン</a>で解説しています。</p>
+<h2>安全面と注意点</h2>
+<p>・<strong>確認のための一時停止</strong>：送信やファイルの完全削除など一部の操作の前には、Skydiveが一時停止してレビューを求めます<br>
+・<strong>画面や音声は保存されない</strong>：Skydiveアプリの画面画像・映像・マイク音声は保存・保持されません<br>
+・<strong>例外</strong>：安全チェックで問題が検出された場合は、プロンプトや発話の文字起こし、画面内容のテキスト要約、操作記録が保持される場合があります<br>
+・<strong>速さの限界</strong>：読み込みが遅いページや、操作速度に上限を設けているアプリでは速さが制限されます</p>
+<p>AIに仕事を任せる「AIエージェント」の考え方は<a href="/articles/muse-shokai.html">Museとは？Metaの個人AIエージェント入門</a>でも解説しています。ChatGPTの最新モデルについては<a href="/articles/gpt-6-3-astra.html">GPT-6.3 Astraとは？利用枠3倍・動画と音声を直接理解する新モデル</a>、低価格プランは<a href="/articles/chatgpt-go.html">ChatGPT Goとは？月8ドルのプランとPlusの違い</a>をご覧ください。公式発表は<a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI公式「Meet Skydive」</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. Skydiveは無料プランで使えますか？</strong><br>A. 公式発表で案内されている対象はProユーザー（EEA・英国・スイスを除く全地域）とBusiness Premiumユーザーで、無料プランは対象に含まれていません。</p>
+<p><strong>Q. SkydiveはWindowsで使えますか？</strong><br>A. 現時点ではChatGPTデスクトップアプリ（macOS）向けです。Windows版は「近日対応予定」とされていますが、具体的な日付は公式未発表です。</p>
+<p><strong>Q. Skydiveに追加料金はかかりますか？</strong><br>A. かかりません。既存のChatGPTとCodexの利用枠から消費されます。全枠をSkydiveに使った場合、Pro 100で週5時間、Pro 200で週10時間、Pro 500（Default）で週25時間が目安です。</p>
+""" + RELATED,
+},
 ]
