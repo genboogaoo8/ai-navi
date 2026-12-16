@@ -151,6 +151,7 @@ ARTICLES = [
 <p>Geminiの有料プランの料金や無料版との違いをくわしく知りたい人は、<a href="/articles/gemini-ai-pro-ryoukin.html">Geminiの有料プラン『Google AI Pro』とは？</a>の記事で解説しています。</p>
 <h2>3つとも無料で試せるのが最大のポイント</h2>
 <p>3サービスとも無料プランがあるため、「比較記事だけで決めずに、同じ質問を3つに投げて比べてみる」のが一番確実です。1週間ほど無料で併用し、自分の用途で一番しっくりきたものを有料化するのがおすすめです。</p>
+<p>調べものに使うなら、回答に出典が付くPerplexityも含めて比べた<a href="/articles/ai-search-hikaku.html">AI検索おすすめ比較</a>も参考にしてください。</p>
 <h2>よくある質問</h2>
 <p><strong>Q. ChatGPTとClaude、料金はどちらが安いですか？</strong><br>A. 個人向け主力プランはどちらも月20ドル（ChatGPT Plus／Claude Pro）です。Claude Proは年払いだと月17ドル相当になります。</p>
 <p><strong>Q. Geminiの有料版の名前と料金は？</strong><br>A. 現在の公式名称は「Google AI Pro」（旧称Gemini Advanced）です。日本円価格は公式ページでご確認ください。本記事では未確認の金額は記載していません。</p>
@@ -370,6 +371,7 @@ ARTICLES = [
 ・GmailやGoogleドキュメントなど、普段使っているGoogleアプリの中でGeminiを使いたい人<br>
 ・Googleフォトやドライブの容量が足りず、ストレージも増やしたい人（5TB）<br>
 ・YouTube Premium Liteや家族共有もまとめて活用したい人</p>
+<p>なお、2026年12月に発表された新しいGeminiエージェントは無料で提供されます（先行は米国・カナダ・オーストラリア・韓国）。くわしくは<a href="/articles/gemini-agent.html">Geminiの新エージェントとは？</a>で解説しています。</p>
 <p>同じ価格帯の有料AIとして、Claude Pro（月20ドル）とも比べたい人は<a href="/articles/claude-ryoukin.html">Claudeの料金プラン</a>の記事もあわせてどうぞ。</p>
 <h2>申し込み前の注意点</h2>
 <p>・<strong>円価格は公式未公表</strong>：この記事はドル表記のみです。実際の請求額は申し込み画面でご確認ください<br>
@@ -720,6 +722,108 @@ ARTICLES = [
 <p><strong>Q. Skydiveは無料プランで使えますか？</strong><br>A. 公式発表で案内されている対象はProユーザー（EEA・英国・スイスを除く全地域）とBusiness Premiumユーザーで、無料プランは対象に含まれていません。</p>
 <p><strong>Q. SkydiveはWindowsで使えますか？</strong><br>A. 現時点ではChatGPTデスクトップアプリ（macOS）向けです。Windows版は「近日対応予定」とされていますが、具体的な日付は公式未発表です。</p>
 <p><strong>Q. Skydiveに追加料金はかかりますか？</strong><br>A. かかりません。既存のChatGPTとCodexの利用枠から消費されます。全枠をSkydiveに使った場合、Pro 100で週5時間、Pro 200で週10時間、Pro 500（Default）で週25時間が目安です。</p>
+""" + RELATED,
+},
+{
+"id": "gemini-agent",
+"cat": "話題のAIエージェント",
+"title": "Geminiの新エージェントとは？無料で使える先行4か国とGemini Liveの70超言語対応を解説",
+"desc": "Googleが2026年12月14日に発表した新しいGeminiエージェントを公式ブログで解説。料金は無料、まず米国・カナダ・オーストラリア・韓国で提供開始（日本での提供時期は公式未発表）。毎朝のまとめ、Gmail・カレンダー連携、安全の仕組みと、全世界展開のGemini Live（Gemini 4 Live・70超の言語と方言）を表で整理します。",
+"body": """
+<p>Googleは2026年12月14日、Geminiアプリの<strong>新しい「Geminiエージェント」</strong>を発表しました。素早い質問、進行中の計画、バックグラウンドで進める用事を、<strong>1つの継続する会話（新しい「Agent」タブ）の中でまとめて扱える</strong>のが特徴です。この記事では、Google公式ブログの発表（2026年12月16日確認）で確認できた内容だけをまとめます。</p>
+<h2>結論：Geminiエージェントは誰が・いくらで使える？</h2>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>発表日</td><td>2026年12月14日</td></tr>
+<tr><td>料金</td><td>無料</td></tr>
+<tr><td>先行提供の国</td><td>米国・カナダ・オーストラリア・韓国の対象ユーザーから展開開始（今後数日で拡大）</td></tr>
+<tr><td>日本</td><td><strong>初期対象の4か国に含まれていません。日本での提供時期は公式未発表</strong>です</td></tr>
+<tr><td>その他の国</td><td>来年初めに拡大予定</td></tr>
+<tr><td>対応OS</td><td>Android、iOS、Web、macOS、Windows</td></tr>
+<tr><td>Gemini Liveの新エージェント機能</td><td>全世界で展開。Android／iOSで無料、新モデルGemini 4 Live搭載、70を超える言語・方言に対応</td></tr>
+</table>
+<p class="note">※「来年初めに拡大予定」とされている国に日本が含まれるかどうかは、公式発表では確認できていません。</p>
+<h2>Geminiエージェントで何ができる？</h2>
+<p>新しいGeminiエージェントは、毎朝その日の<strong>優先事項・予定の重なり・受信箱とカレンダーの重要な更新をまとめた「rundown（まとめ）」</strong>を会話の中に表示します。日中は必要なときだけ通知してくれる仕組みで、たとえば次のような場面が紹介されています。</p>
+<p>・未払いの請求書の期限が近いときの警告<br>
+・カレンダーの二重予約の検出<br>
+・返信が必要な緊急メールのお知らせ<br>
+・まだ終わっていないTo-Doの提示</p>
+<p>どんなことを通知してほしいかは、<strong>自然な言葉で調整</strong>できます。</p>
+<h2>Personal Intelligence：Googleアプリとつながる</h2>
+<p>「Personal Intelligence」は、利用者が選んだGoogleアプリ（Gmail、カレンダー、ドライブ、フォトなど）の情報をつなぎ、予定・好み・進行中の計画を理解する仕組みです。複雑な初期設定は不要とされています。そのうえで、エージェントには次のような用事を任せられます。</p>
+<table>
+<tr><th>できること</th><th>内容</th></tr>
+<tr><td>Gmail</td><td>返信の下書きを準備</td></tr>
+<tr><td>カレンダー</td><td>予定を登録</td></tr>
+<tr><td>Webリサーチ</td><td>商品や価格を調べる</td></tr>
+<tr><td>買い物</td><td>商品の値下げを監視し、Google Payで安全に購入。対象商品では今後Universal Commerce Protocol（UCP）で購入が高速化される予定</td></tr>
+<tr><td>電話</td><td>対象地域では、地元の店に電話して見積もりの比較、在庫の確認、予約ができる</td></tr>
+<tr><td>Google Messages</td><td>Androidで近日ベータ提供。テキストの要約や返信の下書き・送信を支援</td></tr>
+</table>
+<p class="note">※店への電話機能は、先行提供されている対象地域での機能として紹介されています。日本で使えるかどうかは公式未発表です。</p>
+<p>Geminiの有料プランで何が増えるのかは、<a href="/articles/gemini-ai-pro-ryoukin.html">Geminiの有料プラン『Google AI Pro』とは？料金月19.99ドル・無料版との違い</a>で解説しています。</p>
+<h2>安全性：勝手に送信・購入しない仕組み</h2>
+<p>・<strong>進捗の確認</strong>：Activityでいつでも作業の進み具合を確認でき、自分で画面操作を引き継げます<br>
+・<strong>重要な操作は承認制</strong>：メッセージの送信や購入などは、音声または1タップでの承認が必要です<br>
+・<strong>分離された環境で実行</strong>：バックグラウンドのWeb作業は、Google CloudのAgent Compute Engineによる、ハードウェアで分離された専用の仮想マシン内で行われます<br>
+・<strong>プライバシー設定</strong>：履歴と接続するアプリは、プライバシー設定で個別に管理できます</p>
+<h2>Gemini Liveの新エージェント機能（全世界で展開）</h2>
+<p>先行4か国限定のGeminiエージェントとは別に、音声で会話する<strong>Gemini Live</strong>にもエージェント機能が加わりました。こちらは全世界で展開され、<strong>Android／iOSで無料</strong>、新モデル<strong>Gemini 4 Live</strong>を搭載し、<strong>70を超える言語・方言</strong>に対応します。</p>
+<table>
+<tr><th>機能</th><th>公式で紹介されている例</th></tr>
+<tr><td>見せたものを整理して行動に</td><td>カメラや画面共有で見せたものを整理。店の商品をスキャンしてウィッシュリスト化、収納棚を撮影してGoogleスプレッドシートで在庫化、オンラインの商品比較をGoogleドキュメントに保存</td></tr>
+<tr><td>並行して頼める</td><td>話しながら複数の用事を同時に依頼でき、途中で方向転換も可能</td></tr>
+<tr><td>終わった後も作業が続く</td><td>Liveの通話を終えた後もバックグラウンドで作業が続き、ドキュメント・下書きメール・リサーチができたら通知</td></tr>
+</table>
+<h2>使い方</h2>
+<p>1. <strong>Geminiエージェント</strong>：Geminiアプリの左メニューから新しい「Agent」タブを選びます（対象国のみ）<br>
+2. <strong>Gemini Live</strong>：GeminiアプリのLiveアイコンをタップします</p>
+<p>ChatGPT・Claudeとの違いは<a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較</a>、0円で使えるAIをまとめて知りたい人は<a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a>をご覧ください。公式発表は<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener">Google公式ブログ「new Gemini agent」</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. Geminiエージェントは日本で使えますか？</strong><br>A. 初期の提供対象は米国・カナダ・オーストラリア・韓国の4か国で、日本は含まれていません。その他の国へは来年初めに拡大予定とされていますが、日本での提供時期は公式未発表です。</p>
+<p><strong>Q. Geminiエージェントの料金はいくらですか？</strong><br>A. 無料です。Android、iOS、Web、macOS、Windowsで、対象国の対象ユーザーから順に提供されます。</p>
+<p><strong>Q. Gemini Liveの新機能は誰でも使えますか？</strong><br>A. Gemini Liveの新しいエージェント機能は全世界で展開され、Android／iOSで無料です。新モデルGemini 4 Liveを搭載し、70を超える言語・方言に対応しています。</p>
+""" + RELATED,
+},
+{
+"id": "ai-search-hikaku",
+"cat": "AI検索",
+"title": "AI検索おすすめ比較｜PerplexityはPro年払い月17ドル・無料でも出典付きで調べられる3ツールの料金",
+"desc": "AI検索・調べものツールをPerplexity・ChatGPT・Geminiの3つで比較。Perplexityは無料でも出典付きの検索が使え、Proは年払い時月17ドル、Maxは年払い時月167ドル。ChatGPTはGo月8ドル・Plus月20ドル、GeminiのGoogle AI Proは月19.99ドル。公式情報の料金表と目的別の選び方を解説します。",
+"body": """
+<p>「AIで調べものをしたいけど、答えが本当に正しいか確認したい」という人向けに、<strong>AI検索・調べもの向けの3ツール（Perplexity・ChatGPT・Gemini）を料金と使い方の違いで比較</strong>します。料金はすべて公式情報で確認できた数字だけを載せています（日本円価格は各社とも公式未公表のため米ドル表記です）。</p>
+<h2>結論：AI検索3ツールの料金比較表</h2>
+<table>
+<tr><th></th><th>Perplexity</th><th>ChatGPT</th><th>Gemini（Google）</th></tr>
+<tr><td>タイプ</td><td>出典付きのAI検索専用型</td><td>汎用チャットの中でWeb検索も使える汎用型</td><td>Google検索・Googleアプリと連携する調べもの型</td></tr>
+<tr><td>無料プラン</td><td>あり（0ドル）。基本検索は実質無制限で出典付き</td><td>あり（0ドル）</td><td>あり</td></tr>
+<tr><td>主な有料プラン</td><td>Pro 年払い時 月17ドル／Max 年払い時 月167ドル</td><td>Go 月8ドル／Plus 月20ドル（米国価格）</td><td>Google AI Pro 月19.99ドル（米国価格）</td></tr>
+<tr><td>向いている人</td><td>出典を必ず確認したい調べもの</td><td>文章作成や相談もまとめてしたい人</td><td>Googleアプリと連携したい人・音声で調べものをしたい人</td></tr>
+</table>
+<p class="note">※Perplexityの料金ページの表示は、いずれも年払いにした場合の月額換算です。日本円価格は3ツールとも公式未公表のため、実際の請求額は申し込み画面でご確認ください。</p>
+<h2>Perplexity：すべての回答に出典が付くAI検索</h2>
+<p>Perplexityは、<strong>すべての回答にインラインの引用（出典）が付き、主張の根拠を自分で確認できる</strong>のが最大の特徴です。GPT-6.2 Sol、Gemini 4 Neon、Gemini 4 Hydrogen、Claude Sonnet 5.5、Kimi K3、GLM 5.3など複数のトップAIモデルから、タスクに合うモデルを自動で選んでくれます（Pro以上は自分でモデルを選択可能）。Computerにアプリやドキュメントの作成を依頼することもできます。</p>
+<table>
+<tr><th>プラン</th><th>料金（公式表示）</th><th>主な内容</th></tr>
+<tr><td>Free</td><td>0ドル</td><td>基本検索は実質無制限で出典付き。Pro Searchは1日3回まで、Researchは月1回まで</td></tr>
+<tr><td>Pro</td><td>年払い時 月17ドル</td><td>モデル選択、Deep Research、ファイル・アプリ作成、画像生成、限定の動画生成、Computerの週次利用枠、4,000ボーナス・クレジット</td></tr>
+<tr><td>Max</td><td>年払い時 月167ドル</td><td>Proの内容に加えて、月10,000 Computerクレジット、35,000ボーナス・クレジット、最高の利用枠、上位推論モデル、優先サポート、新製品への早期アクセス</td></tr>
+</table>
+<p class="note">※プランの内容はPerplexity公式ヘルプのプラン表（2026年12月15日時点）、料金は公式料金ページ（2026年12月16日確認）に基づきます。月払い時の料金は本記事では確認できていないため記載していません。</p>
+<h2>ChatGPT：調べものも文章作成も1つで</h2>
+<p>ChatGPTは汎用のAIチャットで、その中でWeb検索も使えます。調べた内容をもとに文章をまとめたり、相談したりまで1つのアプリで済ませたい人に向いています。料金はFree 0ドル、Go 月8ドル、Plus 月20ドル（米国価格）です。検索機能だけの細かい回数制限は公式で確認できていないため、本記事では記載していません。プランの違いは<a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較</a>でも比べています。</p>
+<h2>Gemini：Googleアプリ連携と音声で調べもの</h2>
+<p>GeminiはGoogleのAIで、Google検索やGmail・カレンダーなどのGoogleアプリと連携した調べものに向いています。無料版があり、有料のGoogle AI Proは月19.99ドル（米国価格）です。2026年12月に発表されたGemini Liveの新しいエージェント機能は、Android／iOSで無料・全世界で展開され、70を超える言語・方言に対応しています。くわしくは<a href="/articles/gemini-agent.html">Geminiの新エージェントとは？無料で使える先行4か国とGemini Liveの70超言語対応を解説</a>をご覧ください。検索回数などの細かい数字は公式で確認できていないため記載していません。</p>
+<h2>目的別：AI検索の選び方</h2>
+<p>・<strong>出典を必ず確認したい調べもの → Perplexity</strong>：回答ごとに出典が付くので、ニュースや仕様の確認など「根拠が大事」な調べものに向いています。まずは無料プランで十分試せます<br>
+・<strong>文章作成や相談もまとめて → ChatGPT</strong>：調べた内容をそのまま文章にしたり、続けて相談したりしたい人向けです<br>
+・<strong>Googleアプリと連携・音声で調べもの → Gemini</strong>：Gmailやカレンダーと組み合わせたい人、話しかけて調べたい人向けです</p>
+<p>3ツールとも無料で始められるので、同じ質問を投げて答えと出典の出し方を比べてみるのがおすすめです。0円で使えるAIをまとめて知りたい人は<a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a>も参考にしてください。料金は<a href="https://www.perplexity.ai/pro" target="_blank" rel="noopener">Perplexity公式の料金ページ</a>でも確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. Perplexityは無料で使えますか？</strong><br>A. はい。Freeプラン（0ドル）でも基本検索は実質無制限で、回答には出典が付きます。ただしPro Searchは1日3回まで、Researchは月1回までです。</p>
+<p><strong>Q. Perplexity Proの料金はいくらですか？</strong><br>A. 公式料金ページの表示は年払い時で月17ドルです。上位のMaxは年払い時で月167ドルです。日本円価格は公式未公表のため、申し込み画面でご確認ください。</p>
+<p><strong>Q. AI検索とChatGPTはどう使い分ければいいですか？</strong><br>A. 回答の根拠（出典）を必ず確認したい調べものはPerplexity、調べた内容をもとに文章作成や相談までしたいならChatGPTが目安です。Googleアプリと連携したい場合や音声で調べたい場合はGeminiも候補になります。</p>
 """ + RELATED,
 },
 ]

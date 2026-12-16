@@ -5,7 +5,7 @@ import os, re, json, html
 BASE = "https://ai-navi-navy.vercel.app"
 SITE = "AIつかい方ナビ"
 OUT = os.path.dirname(os.path.abspath(__file__))
-DATE = "2026-12-15"
+DATE = "2026-12-16"
 VERIFICATION_TAGS = '<meta name="google-site-verification" content="7aX5PGTdnBzfcar3EX6zoYTTGO7PbUatJPL04Cs2_Oo" />'
 
 ADSENSE_HEAD = """<meta name="google-adsense-account" content="ca-pub-1647533670896139">
@@ -22,6 +22,7 @@ CAT_STYLE = {
     "話題のAIエージェント": ("#6d28d9", "#1d4ed8", "AIエージェント", "agent"),
     "AIスライド作成": ("#0f766e", "#1d4ed8", "AIスライド", "slide"),
     "AIライティング": ("#b45309", "#be185d", "AIライティング", "writing"),
+    "AI検索": ("#155e75", "#4338ca", "AI検索", "search"),
 }
 CAT_DESC = {
     "ChatGPT入門": "ChatGPTの始め方・料金プランを初心者向けに。",
@@ -32,6 +33,7 @@ CAT_DESC = {
     "話題のAIエージェント": "仕事を任せられる新しいAIエージェントを解説。",
     "AIスライド作成": "テーマを入れるだけで資料のたたき台ができるAIを比較。",
     "AIライティング": "SEO記事やブログ文章を自動生成するAIライティングツールを解説。",
+    "AI検索": "出典を示すAI検索・調べものツールを料金で比較。",
 }
 POPULAR = ["chatgpt-hajimekata", "muryou-ai-matome", "muse-shokai"]
 
