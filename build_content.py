@@ -885,4 +885,125 @@ ARTICLES = [
 <p><strong>Q. 作れる曲の長さと音質は？</strong><br>A. 曲の長さは45秒〜5分、音質は48kHzです。</p>
 """ + RELATED,
 },
+{
+"id": "muse-video-2",
+"cat": "AI動画生成",
+"title": "Muse Video 2とは？最大30秒・音声付き動画を作れるMetaの新AIの使い方とImage 2",
+"desc": "Metaが2026年12月16日に発表した動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を公式情報で解説。1クリップ最大30秒・画面に同期した音声付きで、複数シーンをつないだ物語動画やクリップの延長ができます。Instagram・Edits・WhatsApp・Messengerでの展開、料金と日本での提供範囲が公式未明示である点も整理します。",
+"body": """
+<p>「AIで音声付きの短い動画を作りたい」「InstagramやWhatsAppで使えるMetaの新しいAIが気になる」という人向けに、Metaの新しい動画生成AI<strong>「Muse Video 2」</strong>と画像生成AI<strong>「Muse Image 2」</strong>を結論から紹介します。Muse Video 2は、<strong>1クリップ最大30秒・画面に同期した音声付き</strong>の動画を作れ、1回の依頼から複数シーンをつないだ長めの物語動画にもできます。この記事では、Meta公式ニュースルームの発表「Tell Your Story With New Muse Image and Video Features」（2026年12月16日発表、12月17日更新）で確認できた内容だけをまとめます。</p>
+<h2>結論：Muse Video 2とMuse Image 2の概要</h2>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>提供元</td><td>Meta</td></tr>
+<tr><td>発表</td><td>2026年12月16日（Meta公式ニュースルーム、12月17日更新）</td></tr>
+<tr><td>Muse Video 2</td><td>1クリップ最大30秒、画面に同期した音声付き。複数シーンのクリップを作ってつなげ、長めの物語動画にできる</td></tr>
+<tr><td>Muse Image 2</td><td>MuseとMeta AIの画像生成・編集を強化。ポートレート、商品、ポスター、場所、イラストをよりリアルに</td></tr>
+<tr><td>使える場所</td><td>Muse、Meta AI。Instagram、Edits、WhatsApp、Messengerで順次強化中。開発者はMeta Model APIとMuse Code経由</td></tr>
+<tr><td>透かし</td><td>生成した画像・動画にはAI生成を示す見えない透かし「Content Seal」が入る</td></tr>
+<tr><td>料金</td><td><strong>公式発表では明示されていません</strong></td></tr>
+<tr><td>日本での提供範囲</td><td><strong>公式発表では明示されていません</strong></td></tr>
+</table>
+<p class="note">※料金と日本での提供範囲は公式発表に記載がないため、無料・有料のどちらとも断定していません。最新の条件はMeta公式の案内でご確認ください。</p>
+<h2>Muse Video 2でできること</h2>
+<table>
+<tr><th>機能</th><th>内容</th></tr>
+<tr><td>最大30秒・音声付きクリップ</td><td>個別のクリップは最大30秒で、画面の動きに同期した音声が付きます</td></tr>
+<tr><td>複数シーンの物語動画</td><td>1回の依頼から複数シーンのクリップを作り、つなげて長めの物語動画にできます</td></tr>
+<tr><td>クリップの延長</td><td>動き・照明・音声を引き継いだまま、続きの映像を新しく生成できます</td></tr>
+<tr><td>参照による一貫性</td><td>新しいシーンを作るときに画像や動画を参照として渡し、キャラクターやスタイルをそろえられます</td></tr>
+<tr><td>画像から始める</td><td>スタイルの起点として画像から動画づくりを始められます</td></tr>
+<tr><td>Ideasタブ</td><td>プリセットや着想（アイデア）を一覧で見られます</td></tr>
+</table>
+<p>MuseそのものについてはMuseの基本を解説した<a href="/articles/muse-shokai.html">Museとは？ChatGPTとの違い・始め方と招待コード</a>をご覧ください。</p>
+<h2>Muse Image 2：画像の生成・編集と動画のキーフレーム指示</h2>
+<p>Muse Image 2は、MuseとMeta AIの画像生成・編集を強化するモデルです。<strong>ポートレート、商品、ポスター、場所、イラスト</strong>をよりリアルに作れるようになりました。</p>
+<p>動画づくりと組み合わせると、<strong>動画の編集中にキーフレームを選び、特定のタイムスタンプに対して変更を指示</strong>できます。公式発表の例では「ここは照明を暖かくして、そのあと部屋のワイドショットに切り替えて」のように、場面ごとに言葉で直しを頼めます。</p>
+<p>ほかの画像生成AIと料金や無料枠を比べたい人は<a href="/articles/gazou-seisei-ai-hikaku.html">画像生成AIおすすめ比較</a>、Googleの画像AIは<a href="/articles/nano-banana-3.html">Nano Banana 3とは？</a>も参考にしてください。</p>
+<h2>どこで使える？アプリ別の展開</h2>
+<table>
+<tr><th>アプリ・入口</th><th>公式発表の内容</th></tr>
+<tr><td>Muse／Meta AI</td><td>Muse Video 2での動画生成、Muse Image 2での画像生成・編集</td></tr>
+<tr><td>Instagram</td><td>写真を短いスタイル付き動画にする新しい動画エフェクト（ストーリー向け）</td></tr>
+<tr><td>Edits</td><td>新しいエフェクト</td></tr>
+<tr><td>WhatsApp／Messenger／InstagramのDirect</td><td>Meta AIチャット内での画像生成・編集を強化</td></tr>
+<tr><td>広告主向け</td><td>Meta Advantage+クリエイティブの画像生成と、Ads Creative Studioの動画生成をこれらのモデルが担当</td></tr>
+<tr><td>開発者向け</td><td>Meta Model APIとMuse Code経由で利用可能</td></tr>
+</table>
+<p class="note">※各アプリでは「順次強化中」とされており、日本で今すぐ使えるかどうかは公式発表に明示がありません。</p>
+<h2>使い方：Muse Video 2で動画を作る流れ</h2>
+<p>1. <strong>起点を決める</strong>：テキストで依頼するか、スタイルの起点にしたい画像から始めます。迷ったらIdeasタブでプリセットや着想を探します<br>
+2. <strong>シーンを作る</strong>：1回の依頼で複数シーンのクリップ（各最大30秒・音声付き）を作り、つなげて物語にします<br>
+3. <strong>続きを伸ばす</strong>：気に入ったクリップは、動き・照明・音声を引き継いで延長できます<br>
+4. <strong>一貫性を保つ</strong>：新しいシーンでは画像や動画を参照として渡し、キャラクターやスタイルをそろえます<br>
+5. <strong>細部を直す</strong>：キーフレームを選んで、特定のタイムスタンプに「照明を暖かく」などの変更を指示します</p>
+<p>クリエイターや中小企業は、これらの機能を広告やコンテンツ制作に使えます。動画に合わせるBGMをAIで作りたい人は<a href="/articles/lyria-4.html">Lyria 4とは？Googleの音楽生成AI</a>、プレゼン資料をAIで作りたい人は<a href="/articles/ai-slide-hikaku.html">AIスライド作成ツール比較</a>もあわせてどうぞ。</p>
+<h2>注意点：透かしと料金・提供範囲</h2>
+<p>・<strong>Content Seal（見えない透かし）</strong>：MuseまたはMeta AIで生成した画像・動画には、AI生成であることを示す見えない透かし技術Content Sealが入ります<br>
+・<strong>料金</strong>：公式発表では明示されていません。無料・有料のどちらとも断定できないため、利用前にアプリ内の案内をご確認ください<br>
+・<strong>日本での提供範囲</strong>：公式発表では明示されていません。Instagram・Edits・WhatsApp・Messengerでも「順次強化中」とされています</p>
+<p>公式発表は<a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/" target="_blank" rel="noopener">Meta公式ニュースルーム</a>の「Tell Your Story With New Muse Image and Video Features」で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. Muse Video 2は無料で使えますか？</strong><br>A. 料金は公式発表では明示されていません。無料とも有料とも断定できないため、MuseやMeta AIのアプリ内の案内をご確認ください。</p>
+<p><strong>Q. Muse Video 2で作れる動画の長さは？</strong><br>A. 個別のクリップは最大30秒で、画面に同期した音声が付きます。1回の依頼から複数シーンのクリップを作ってつなげれば、より長い物語動画にできます。クリップの延長も可能です。</p>
+<p><strong>Q. AIで作った動画だと分かるようになっていますか？</strong><br>A. はい。MuseまたはMeta AIで生成した画像・動画には、AI生成と示すための見えない透かし技術「Content Seal」が入ります。</p>
+""" + RELATED,
+},
+{
+"id": "claude-outlook",
+"cat": "定番AI比較",
+"title": "Claude for Outlookとは？使い方と料金｜有料プラン全般で正式版になりメール要約・返信下書きができる",
+"desc": "AnthropicのOutlook向けアドイン「Claude for Outlook」がパブリックベータを終了し正式版に。未読メールの仕分け、長いスレッドの要約、自分の文体での返信下書き（自動送信なし）ができます。対象はPro・Max・Team・Enterpriseの有料プランで無料プランは対象外。対応環境・始め方・料金を公式情報で解説します。",
+"body": """
+<p>「Outlookのメール処理をAIで楽にしたい」という人向けに、Anthropicの<strong>「Claude for Outlook」</strong>を結論から紹介します。Claude for Outlookは、Outlookの中で<strong>未読メールの仕分け・長いスレッドの要約・返信の下書き作成</strong>ができるClaudeのアドインです。パブリックベータを終了して<strong>正式版</strong>になり、<strong>Claudeの全ての有料プランで利用可能</strong>です。この記事では、Anthropic公式のchangelog「Claude for Outlook is now generally available」と公式ドキュメント「Use Claude for Outlook」で確認できた内容だけをまとめます。</p>
+<h2>結論：Claude for Outlookの概要</h2>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>提供元</td><td>Anthropic</td></tr>
+<tr><td>提供状況</td><td>パブリックベータを終了し正式版（GA）</td></tr>
+<tr><td>対象プラン</td><td>Pro／Max／Team／Enterprise（全ての有料プラン）。<strong>無料プランでは利用不可</strong></td></tr>
+<tr><td>できること</td><td>未読メールの仕分け（トリアージ）、長いスレッドの要約、返信の下書き作成、自分の文体の学習</td></tr>
+<tr><td>送信</td><td>自動送信はしない。下書きは作成画面に下書きのまま残る</td></tr>
+<tr><td>入手方法</td><td>Microsoft Marketplaceからインストール</td></tr>
+<tr><td>アドイン単体の料金</td><td>公式に案内なし（有料プランで使える機能）</td></tr>
+</table>
+<p>これでExcel・PowerPoint・Word・Outlookの<strong>4つのMicrosoft 365向けClaudeアドインがすべて正式版</strong>になりました。</p>
+<h2>Claude for Outlookでできること</h2>
+<table>
+<tr><th>機能</th><th>内容</th></tr>
+<tr><td>未読メールの仕分け</td><td>たまった未読メールをトリアージし、どれから対応するか整理できます</td></tr>
+<tr><td>スレッドの要約</td><td>やり取りが長く続いたメールスレッドを要約できます</td></tr>
+<tr><td>返信の下書き</td><td>返信文の下書きを作成します。<strong>自動では送信されず</strong>、作成画面に下書きとして残るので、自分で確認してから送れます</td></tr>
+<tr><td>自分の文体を学習</td><td>自分の書き方を学習させ、自分らしい文体で下書きを作らせることができます</td></tr>
+</table>
+<h2>料金：Claudeの有料プランで使える</h2>
+<p>Claude for Outlookのアドイン単体の料金は公式に案内されていません。<strong>Claudeの有料プランに含まれて使える機能</strong>と考えてください。Claudeの料金（claude.com/pricing、2026年12月8日確認）は次のとおりです。</p>
+<table>
+<tr><th>プラン</th><th>料金</th><th>Claude for Outlook</th></tr>
+<tr><td>Free</td><td>0ドル</td><td>利用不可</td></tr>
+<tr><td>Pro</td><td>月20ドル（年払い換算 月17ドル）</td><td>利用可能</td></tr>
+<tr><td>Max</td><td>月100ドルから</td><td>利用可能</td></tr>
+<tr><td>Team／Enterprise</td><td>本記事では未記載（公式サイトで確認）</td><td>利用可能</td></tr>
+</table>
+<p class="note">※金額は米ドル表記です。プランごとの違いや日本円での注意点は<a href="/articles/claude-ryoukin.html">Claudeの料金プラン解説</a>をご覧ください。</p>
+<h2>対応環境：使えるOutlookと条件</h2>
+<table>
+<tr><th>Outlook</th><th>条件</th></tr>
+<tr><td>Outlook on the web</td><td>メールボックスがExchange Online上にあること</td></tr>
+<tr><td>新しいOutlook／クラシックOutlook（Windows）</td><td>Microsoft 365サブスクリプションが必要。メールボックスがExchange Online上にあること</td></tr>
+<tr><td>Outlook on Mac</td><td>Microsoft 365サブスクリプションが必要。macOS 13.3以降。メールボックスがExchange Online上にあること</td></tr>
+</table>
+<p class="note">※すべてのクライアントで、メールボックスがExchange Online上にあることが必要です。</p>
+<h2>使い方：始め方</h2>
+<p>1. <strong>Claudeの有料プラン（Pro／Max／Team／Enterprise）を用意する</strong>：無料プランでは使えません<br>
+2. <strong>Microsoft Marketplaceからインストールする</strong>：インストール・権限・管理者同意の扱いはベータ時と同じです<br>
+3. <strong>Outlookでメールを開いて依頼する</strong>：未読の仕分け、スレッドの要約、返信の下書きなどを頼みます。下書きは作成画面に残るので、内容を確認してから自分で送信します</p>
+<p>すでにベータ版を使っている人は、<strong>何もする必要はありません</strong>。</p>
+<p>Microsoft 365でAIを使う選択肢としては、Microsoft純正の<a href="/articles/copilot-microsoft365-premium.html">Copilot（Microsoft 365）の解説</a>もあります。ChatGPT・Geminiとの違いは<a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較</a>で比べています。公式情報は<a href="https://claude.com/changelog/claude-for-outlook-generally-available" target="_blank" rel="noopener">Claude公式changelog</a>と<a href="https://claude.com/docs/office-agents/outlook" target="_blank" rel="noopener">Claude公式ドキュメント（Claude for Outlook）</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. Claude for Outlookは無料プランで使えますか？</strong><br>A. 使えません。対象はPro・Max・Team・Enterpriseの有料プランです。アドイン単体の料金は公式に案内されておらず、有料プランで使える機能として提供されています。</p>
+<p><strong>Q. Claudeが勝手にメールを送信することはありますか？</strong><br>A. ありません。返信は下書きとして作成画面に残るだけで、自動送信はされません。内容を確認してから自分で送信します。</p>
+<p><strong>Q. Macでも使えますか？</strong><br>A. Outlook on Macに対応しています（macOS 13.3以降、Microsoft 365サブスクリプションが必要）。ただし、どのクライアントでもメールボックスがExchange Online上にあることが条件です。</p>
+""" + RELATED,
+},
 ]

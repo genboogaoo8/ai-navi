@@ -174,3 +174,33 @@
 - 未確認のため記事に書かないもの: Flow Music自体の利用料金・無料枠（公式発表に明記なし）、Geminiアプリ早期プレビューの対象国・日本での可否、Google AI Ultraの料金（本記事では触れない）
 - アフィリエイト: Googleに提携カードなし（通常リンクのみ、PRカードなし）
 - 掲載記事: lyria-4
+
+## 追記 2026-12-18: Muse Video 2 / Muse Image 2（Meta）
+
+- 出典: Meta公式ニュースルーム「Tell Your Story With New Muse Image and Video Features」（発表 2026-12-16、更新 2026-12-17、確認日 **2026-12-18**）。URL: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/ （監督が公式確認、記事内リンクもこのURL）
+- Muse Video 2: 個別クリップは最大30秒、画面に同期した音声付き。1回の依頼から複数シーンのクリップを作ってつなげ、長めの物語動画にできる
+- クリップの延長が可能（動き・照明・音声を引き継いで新しい映像を生成）。新しいシーンでは画像や動画を参照として渡し、キャラクターやスタイルの一貫性を保てる
+- スタイルの起点として画像から始められる。Ideasタブでプリセットや着想を閲覧できる
+- Muse Image 2: MuseとMeta AIの画像生成・編集を強化。ポートレート、商品、ポスター、場所、イラストをよりリアルに。動画編集中にキーフレームを選んで特定のタイムスタンプの変更を指示できる（例「ここは照明を暖かくして、そのあと部屋のワイドショットに切り替えて」）
+- 用途: クリエイター・中小企業の広告・コンテンツ制作。広告主向けにはMeta Advantage+クリエイティブの画像生成とAds Creative Studioの動画生成をこれらのモデルが担う
+- 開発者: Meta Model API と Muse Code 経由で利用可能
+- 展開先（順次強化中）: Instagram（写真を短いスタイル付き動画にする新しい動画エフェクト、ストーリー向け）／Edits（新しいエフェクト）／WhatsApp・Messenger・InstagramのDirect（Meta AIチャット内で画像生成・編集を強化）
+- 透明性: MuseまたはMeta AIで生成した画像・動画には、AI生成と示す見えない透かし技術 Content Seal が入る
+- **料金: 公式発表に記載なし＝UNCONFIRMED**（記事では「料金は公式発表では明示されていません」と明記し、無料・有料とも断定しない）
+- **日本での提供範囲: 公式発表に明示なし＝UNCONFIRMED**（記事でその旨を明記）
+- アフィリエイト: Metaに提携カードなし（通常リンクのみ、PRカードなし）
+- 掲載記事: muse-video-2（新カテゴリ「AI動画生成」、slug video）
+
+## 追記 2026-12-18: Claude for Outlook（Anthropic）
+
+- 出典1: https://claude.com/changelog/claude-for-outlook-generally-available 「Claude for Outlook is now generally available」（Anthropic公式、確認日 **2026-12-18**）
+- 出典2: https://claude.com/docs/office-agents/outlook Anthropic公式ドキュメント「Use Claude for Outlook」（確認日 **2026-12-18**）
+- 概要: Outlook向けClaudeアドインがパブリックベータを終了し正式版（GA）に。全ての有料プランで利用可能。これでExcel／PowerPoint／Word／Outlookの4つのMicrosoft 365向けClaudeアドインがすべて正式版
+- できること: 未読メールの仕分け（トリアージ）、長いスレッドの要約、返信の下書き作成。自分の文体の学習も可能。下書きは送信されず作成画面に下書きのまま残る（自動送信なし）
+- 対応環境: Outlook on the web、新しいOutlookとクラシックOutlook（Windows）、Outlook on Mac。Windows版・Mac版はMicrosoft 365サブスクリプションが必要。全クライアントでメールボックスがExchange Online上にあることが必要。Mac版はmacOS 13.3以降
+- 対象プラン: Pro／Max／Team／Enterprise（公式ドキュメント）。無料プランでは利用不可
+- 始め方: Microsoft Marketplaceからインストール。ベータ利用者は対応不要。インストール・権限・管理者同意の扱いはベータ時と同じ
+- Claude料金（既存FACTS確認済み、2026-12-08 claude.com/pricing）: Free 0ドル、Pro 月$20（年払い換算 月$17）、Max 月$100から
+- **アドイン単体の料金: 公式案内なし＝UNCONFIRMED**（記事では有料プランで使える機能として紹介）。Team／Enterpriseの料金は本記事では記載しない
+- アフィリエイト: Anthropicに提携カードなし（通常リンクのみ、PRカードなし）
+- 掲載記事: claude-outlook
