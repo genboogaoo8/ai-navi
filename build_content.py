@@ -826,4 +826,63 @@ ARTICLES = [
 <p><strong>Q. AI検索とChatGPTはどう使い分ければいいですか？</strong><br>A. 回答の根拠（出典）を必ず確認したい調べものはPerplexity、調べた内容をもとに文章作成や相談までしたいならChatGPTが目安です。Googleアプリと連携したい場合や音声で調べたい場合はGeminiも候補になります。</p>
 """ + RELATED,
 },
+{
+"id": "lyria-4",
+"cat": "AI音楽生成",
+"title": "Lyria 4とは？Googleの音楽生成AIの使い方・料金｜最長5分の曲を部分編集できる新モデル",
+"desc": "Google DeepMindが2026年12月15日に発表した音楽生成AI「Lyria 4」を公式情報で解説。生成前に曲の構成を計画し、自分の録音を土台に作れて、気になるセクションやステムだけを直せます。Gemini APIでは1リクエスト0.10ドルで無料枠なし。Flow Musicで利用が始まり、提供先と始め方を表で整理します。",
+"body": """
+<p>「AIで曲を作ってみたい」「自分の演奏や鼻歌をもとに曲にしたい」という人向けに、Googleの新しい音楽生成AI<strong>「Lyria 4」</strong>を結論から紹介します。Lyria 4は、<strong>曲の構成を先に計画してから作り、自分の録音を土台にでき、あとから一部のセクションや楽器だけを直せる</strong>音楽生成AIです。今すぐ使える場所は<strong>Google Flow Music</strong>で、開発者向けのGemini APIの料金は<strong>1リクエスト0.10ドル（無料枠なし）</strong>です。この記事では、Google DeepMind公式ブログとGemini API公式料金ページ（2026年12月17日確認）で確認できた内容だけをまとめます。</p>
+<h2>結論：Lyria 4の料金と使える場所</h2>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>発表</td><td>2026年12月15日（Google DeepMind公式ブログ）</td></tr>
+<tr><td>位置づけ</td><td>Googleの最新音楽生成モデル。「スタジオの共同制作者」のように使える</td></tr>
+<tr><td>曲の長さ・音質</td><td>45秒〜5分、48kHz</td></tr>
+<tr><td>Google Flow Music</td><td>利用開始済み。自分の録音の持ち込み、会話での構成づくり、ステム／セクション編集、DAWへの書き出しに対応</td></tr>
+<tr><td>Gemini API／Google AI Studio</td><td>AI StudioのMusic Playgroundで利用可能。APIのアップロードは楽器のみ対応（ボーカルは近日対応）</td></tr>
+<tr><td>Gemini APIの料金</td><td><strong>1リクエスト0.10ドル。無料枠なし（有料ティアのみ）</strong>。日本円価格は公式未公表</td></tr>
+<tr><td>Gemini for business</td><td>API経由でプライベートプレビュー</td></tr>
+<tr><td>Geminiアプリ</td><td>対象のGoogle AI Ultra契約者向けに早期プレビュー（編集機能と対象拡大は今後数か月）</td></tr>
+<tr><td>YouTube Dream Track</td><td>Shortsで展開中、YouTube Studioは近日</td></tr>
+</table>
+<p class="note">※Flow MusicやGeminiアプリでの利用料金は、公式発表に明記がありません。最新の条件は各サービスの公式サイトでご確認ください。</p>
+<h2>Lyria 4でできること</h2>
+<p>Googleは、Flow Musicの発表記事でLyria 4を<strong>「音楽版のNano Banana」</strong>と表現しています。画像の一部だけを直せる<a href="/articles/nano-banana-3.html">Nano Banana 3</a>のように、曲全体を作り直さずに気になるところだけを直せるのが大きな特徴です。</p>
+<table>
+<tr><th>機能</th><th>内容</th></tr>
+<tr><td>曲の計画</td><td>生成する前に、タイムスタンプ付きの曲構成表（イントロ／ビルドアップ／バース／コーラス／ブリッジ／アウトロ）を作成。各パートのBPM・楽器・スタイル・歌詞まで決めてから曲にします</td></tr>
+<tr><td>自分の録音が起点</td><td>ドラムパターン、ギターリフ、シンセライン、ボーカルなどの単一パート（ステム）をアップロードし、その周りに楽器や歌を重ねられます。鼻歌のメロディや5〜20秒のスタイルクリップも土台にでき、鼻歌を楽器の音に変えることもできます</td></tr>
+<tr><td>部分編集</td><td>曲の一部の時間範囲だけ、歌詞や楽器のフレーズを直せます（ほかの部分はそのまま）</td></tr>
+<tr><td>ステム編集</td><td>ステム（パートごとの音）の抽出・差し替え・再編曲ができます</td></tr>
+<tr><td>カバー・ジャンル変更</td><td>ボーカルを残したままカバーを作ったり、曲全体のジャンルを変えたりできます</td></tr>
+<tr><td>歌詞と翻訳</td><td>歌詞の翻訳は英語・スペイン語・フランス語・イタリア語・ポルトガル語・日本語に対応し、歌い手の声質・メロディ・リズムを保ったまま訳せます</td></tr>
+</table>
+<p>画像を作るAIの料金や無料枠を知りたい人は<a href="/articles/gazou-seisei-ai-hikaku.html">画像生成AIおすすめ比較</a>もあわせてどうぞ。</p>
+<h2>料金：APIは1リクエスト0.10ドル、無料枠はなし</h2>
+<p>Gemini APIの公式料金ページでは、Lyria 4は<strong>1リクエスト0.10ドル</strong>です。<strong>無料枠（Free Tier）はなく、有料ティアのみ</strong>で使えます。部分編集などの<strong>編集ターンも1回ごとに1リクエストとして課金</strong>され、安全フィルタでブロックされたリクエストは課金されません。</p>
+<table>
+<tr><th>モデル</th><th>Gemini APIの料金</th><th>無料枠</th></tr>
+<tr><td>Lyria 4</td><td>1リクエスト0.10ドル</td><td>なし（有料ティアのみ）</td></tr>
+<tr><td>Lyria 3.5（旧モデル）</td><td>1曲0.08ドル</td><td>本記事では未確認</td></tr>
+</table>
+<p class="note">※日本円価格は公式未公表のため米ドル表記です。Flow MusicやGeminiアプリなどアプリから使う場合の料金は公式発表に明記がないため、各サービスの公式サイトでご確認ください。</p>
+<p>無料で使えるAIを探している人は<a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a>も参考にしてください（Lyria 4のAPIには無料枠がない点にご注意ください）。</p>
+<h2>使い方：どこから始めるか</h2>
+<p>1. <strong>Google Flow Music</strong>：すでに利用が始まっている入口です。自分の録音を持ち込み、会話で曲の構成を誘導しながら作り、ステムやセクション単位で直して、DAW（音楽制作ソフト）へ書き出せます<br>
+2. <strong>Google AI StudioのMusic Playground</strong>：Gemini APIとあわせて提供される、開発者向けの入口です。APIでアップロードできるのは現時点では楽器のみで、ボーカルは近日対応予定です（APIは1リクエスト0.10ドル）<br>
+3. <strong>Geminiアプリ（早期プレビュー）</strong>：対象のGoogle AI Ultra契約者向けの早期プレビューです。編集機能と対象の拡大は今後数か月で予定されています<br>
+4. <strong>YouTube Dream Track</strong>：YouTube Shortsで展開中で、YouTube Studioへの対応は近日予定です</p>
+<p>Geminiアプリの最新の動きは<a href="/articles/gemini-agent.html">Geminiの新エージェントとは？</a>でも解説しています。</p>
+<h2>注意点と限界</h2>
+<p>・<strong>公式が認める限界</strong>：音が密に重なったミックスの中でのごく短い部分修正、細かいミキシング調整、複雑な拍子の変更、一部の言語での歌詞の発音は、まだ改善中とされています<br>
+・<strong>SynthID透かし</strong>：生成・編集されたすべてのトラックに、聞き取れないSynthIDの音声透かしが入ります。Geminiアプリの音声検証やSynthID検出ポータルで確認できます<br>
+・<strong>アーティスト名を入れた場合</strong>：プロンプトにアーティスト名を入れても、幅広いインスピレーションとして扱われ、既存の作品と照合するフィルタがかかります</p>
+<p>公式発表は<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" rel="noopener">Google DeepMind公式ブログ「Lyria 4」</a>、API料金は<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">Gemini API公式料金ページ</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. Lyria 4は無料で使えますか？</strong><br>A. Gemini APIには無料枠がなく、有料ティアのみで1リクエスト0.10ドルです。Flow MusicやGeminiアプリなどアプリから使う場合の料金は公式発表に明記がないため、各サービスの公式サイトでご確認ください。</p>
+<p><strong>Q. 日本語の歌詞は作れますか？翻訳できますか？</strong><br>A. 歌詞の翻訳は英語・スペイン語・フランス語・イタリア語・ポルトガル語・日本語に対応しており、歌い手の声質・メロディ・リズムを保ったまま訳せます。なお、一部の言語では歌詞の発音がまだ改善中とされています。</p>
+<p><strong>Q. 作れる曲の長さと音質は？</strong><br>A. 曲の長さは45秒〜5分、音質は48kHzです。</p>
+""" + RELATED,
+},
 ]
