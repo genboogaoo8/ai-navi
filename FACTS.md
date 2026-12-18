@@ -204,3 +204,31 @@
 - **アドイン単体の料金: 公式案内なし＝UNCONFIRMED**（記事では有料プランで使える機能として紹介）。Team／Enterpriseの料金は本記事では記載しない
 - アフィリエイト: Anthropicに提携カードなし（通常リンクのみ、PRカードなし）
 - 掲載記事: claude-outlook
+
+## 追記 2026-12-19: GPT-Live-1.2（OpenAI）
+
+- 出典: OpenAI公式発表「Introducing GPT-Live-1.2」 https://openai.com/index/introducing-gpt-live-1-2/ （発表 2026-12-18、確認日 **2026-12-19**、監督が公式確認）
+- 概要: OpenAIの最も賢く自然な音声モデル。全二重（full-duplex）動画にネイティブ対応し、聞く・話す・見るを同時にできる
+- ChatGPTのデフォルト音声モデル: Plus／Pro／Business／Enterprise は GPT-Live-1.2、Free／Go は GPT-Live-1.2 Quip
+- ライブ動画と画面共有: iOS／Android の ChatGPT で Plus／Pro／Business／Enterprise 向け。Advanced Voice は今月（2026-12）上旬に終了済み
+- 使い方: 音声会話を開始し右上の動画アイコンをタップでライブ動画。画面共有は音声会話中の「+」メニューから「Share screen（画面を共有）」
+- 声: ChatGPTでは新しい声15種類を追加し合計41の声・11言語。APIでは新しい声10種類を追加し合計40の声
+- 開発者: OpenAI APIでも利用可（全二重動画対応）。応答の速さを調整する新パラメータ speech_eagerness
+- ベンチマーク: 動画ベンチマーク5本中4本で他モデル以上か同点、音声ベンチマーク5本中4本で最高
+- 用途例（公式）: 家具の組み立て手順案内、海外旅行での看板・メニューの翻訳、故障した食洗機などの手順案内、画面を見せながらのアプリ操作案内
+- 注意点（公式）: 素早い動きを見逃す、小さい文字を読み間違える、実際は飛ばした手順を「できた」と言う場合がある
+- **料金: GPT-Live-1.2自体の新料金は公式発表なし＝UNCONFIRMED**。使うにはChatGPTのプランが必要で、ライブ動画はPlus（月20ドル）以上が対象、Free／GoはQuip。**API料金の金額は未確認のため記事に書かない**。**JPYは公式未公表**
+- アフィリエイト: OpenAIに提携プログラムなし（通常リンクのみ、PRカードなし）
+- 掲載記事: gpt-live-1-2（カテゴリ ChatGPT入門）
+
+## 追記 2026-12-19: Gemini Helium（Google）
+
+- 出典: Google公式ブログ「Introducing Gemini Helium」 https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ （発表 2026-12-18、確認日 **2026-12-19**、監督が公式確認）
+- 概要: 大量処理・並列サブエージェント・複雑な日常業務向けの高速・効率モデル。新しいGeminiエージェントのデフォルトモデル
+- API料金: 入力 100万トークンあたり **$1.5**、出力 100万トークンあたり **$7.5**。コンテキストウィンドウ 100万トークン。**JPYは公式未公表**（記事ではUSDのみ）
+- 提供先: Gemini API、Google AI Studio、Google Antigravity、Gemini for business、Geminiアプリ、Google検索のAI Mode（Google AI Pro／Ultra契約者向け）
+- 前モデル Gemini Hydrogen との比較（すべてGoogle公式発表の数値）: デフォルトの思考設定でHydrogenの最高知能スコアに匹敵しながら出力トークンは40％超削減。社内ライブコーディングテストで medium思考時に推定コスト20〜30％減、xhighではコーディングターンが最大2倍高速。開発者によるキャンセル・差し戻しが40％減
+- ベンチマーク: Artificial Analysis Intelligence Index v5.1 で xhigh時に55（Hydrogenは50）。Zapier AutomationBench v1.5 で52.0％
+- API開発者向けに minimal（最小）の思考レベルを再導入
+- アフィリエイト: Googleに提携プログラムなし（通常リンクのみ、PRカードなし）
+- 掲載記事: gemini-helium（カテゴリ 定番AI比較）

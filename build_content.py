@@ -1006,4 +1006,120 @@ ARTICLES = [
 <p><strong>Q. Macでも使えますか？</strong><br>A. Outlook on Macに対応しています（macOS 13.3以降、Microsoft 365サブスクリプションが必要）。ただし、どのクライアントでもメールボックスがExchange Online上にあることが条件です。</p>
 """ + RELATED,
 },
+{
+"id": "gpt-live-1-2",
+"cat": "ChatGPT入門",
+"title": "GPT-Live-1.2とは？ChatGPTの音声がカメラで見える新機能｜41の声とライブ動画の使い方",
+"desc": "OpenAIの新しい音声モデルGPT-Live-1.2は、聞く・話す・見るを同時にこなす全二重動画対応モデル。Plus（月20ドル）以上でライブ動画と画面共有が使え、Free・GoはGPT-Live-1.2 Quipがデフォルト。41の声・11言語、プラン別の違い、使い方、注意点を公式情報で解説します。",
+"body": """
+<p>「ChatGPTと話しながら、カメラで見ているものも一緒に分かってほしい」という人向けに、OpenAIの新しい音声モデル<strong>「GPT-Live-1.2」</strong>を結論から紹介します。この記事は、OpenAI公式発表「Introducing GPT-Live-1.2」（2026年12月18日発表）で確認できた内容だけをまとめています。</p>
+<h2>結論：GPT-Live-1.2とは？</h2>
+<p>GPT-Live-1.2は、OpenAIが<strong>最も賢く自然</strong>とする音声モデルです。<strong>全二重（full-duplex）動画にネイティブ対応</strong>しており、ChatGPTが<strong>聞く・話す・見るを同時に</strong>こなせます。スマホのカメラに映したものや画面を見せながら、声で会話できるのが大きな特徴です。</p>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>提供元</td><td>OpenAI</td></tr>
+<tr><td>発表日</td><td>2026年12月18日</td></tr>
+<tr><td>特徴</td><td>全二重動画にネイティブ対応。聞く・話す・見るを同時にできる</td></tr>
+<tr><td>声の数（ChatGPT）</td><td>新しい声15種類を追加し、合計41の声・11言語</td></tr>
+<tr><td>ライブ動画・画面共有</td><td>iOS／AndroidのChatGPTで、Plus／Pro／Business／Enterprise向け</td></tr>
+<tr><td>開発者向け</td><td>OpenAI APIでも利用可（全二重動画対応、新しい声10種類を追加し合計40の声）</td></tr>
+<tr><td>新料金</td><td>GPT-Live-1.2自体の新しい料金は公式発表なし</td></tr>
+</table>
+<p>なお、従来の<strong>Advanced Voiceは今月上旬に終了</strong>しています。</p>
+<h2>プラン別：使える機能の比較</h2>
+<p>GPT-Live-1.2自体の新しい料金は、この発表では示されていません。使うにはChatGPTのプランが必要で、<strong>ライブ動画はPlus（月20ドル）以上が対象</strong>、<strong>Free／GoはGPT-Live-1.2 Quip</strong>がデフォルトの音声モデルです。</p>
+<table>
+<tr><th>プラン</th><th>デフォルトの音声モデル</th><th>ライブ動画・画面共有（iOS／Android）</th></tr>
+<tr><td>Free（無料）</td><td>GPT-Live-1.2 Quip</td><td>対象外</td></tr>
+<tr><td>Go</td><td>GPT-Live-1.2 Quip</td><td>対象外</td></tr>
+<tr><td>Plus（月20ドル）</td><td>GPT-Live-1.2</td><td>利用可能</td></tr>
+<tr><td>Pro</td><td>GPT-Live-1.2</td><td>利用可能</td></tr>
+<tr><td>Business／Enterprise</td><td>GPT-Live-1.2</td><td>利用可能</td></tr>
+</table>
+<p class="note">※金額は米ドル表記です。日本円での価格は公式に公表されていません。API料金の金額はこの記事では扱いません。各プランの料金や違いは<a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方と料金プラン</a>、Goプランについては<a href="/articles/chatgpt-go.html">ChatGPT Goとは？Plusとの違い</a>で解説しています。</p>
+<h2>使い方：ライブ動画と画面共有</h2>
+<p><strong>ライブ動画（カメラ）を使う</strong><br>
+1. iOSまたはAndroidのChatGPTアプリで<strong>音声会話を開始</strong>する<br>
+2. 画面<strong>右上の動画アイコン</strong>をタップする<br>
+3. カメラに見せたいものを映しながら、声で質問する</p>
+<p><strong>画面共有を使う</strong><br>
+1. 音声会話を開始する<br>
+2. 音声会話中に<strong>「+」メニュー</strong>を開く<br>
+3. <strong>「Share screen（画面を共有）」</strong>を選ぶ</p>
+<p class="note">※ライブ動画と画面共有は、iOS／AndroidのChatGPTでPlus／Pro／Business／Enterprise向けの機能です。</p>
+<p>声でAIに操作を任せる使い方に興味がある人は、Macを音声で操作できる<a href="/articles/chatgpt-skydive.html">ChatGPTの新機能Skydive</a>もあわせてどうぞ。</p>
+<h2>GPT-Live-1.2でできること</h2>
+<p>OpenAI公式が挙げている用途例は次のとおりです。</p>
+<table>
+<tr><th>用途</th><th>使い方のイメージ</th></tr>
+<tr><td>家具の組み立て</td><td>部品や手元をカメラに映しながら、組み立て手順を案内してもらう</td></tr>
+<tr><td>海外旅行</td><td>看板やメニューを映して翻訳してもらう</td></tr>
+<tr><td>家電の故障対応</td><td>故障した食洗機などを見せながら、対処の手順を案内してもらう</td></tr>
+<tr><td>アプリの操作</td><td>画面を共有しながら、アプリの操作方法を案内してもらう</td></tr>
+</table>
+<p>性能面では、OpenAIの発表によると<strong>動画ベンチマーク5本中4本で他モデル以上か同点</strong>、<strong>音声ベンチマーク5本中4本で最高</strong>の結果でした。</p>
+<p>開発者向けには、OpenAI APIでも全二重動画に対応したGPT-Live-1.2が使えます。APIでは新しい声10種類が追加されて合計40の声になり、応答の速さを調整する新パラメータ<strong>speech_eagerness</strong>も用意されています。</p>
+<h2>注意点：見落としや読み間違いがある</h2>
+<p>OpenAI公式も、次のような弱点があると明記しています。</p>
+<p>・<strong>素早い動きを見逃す</strong>ことがある<br>
+・<strong>小さい文字を読み間違える</strong>ことがある<br>
+・実際は飛ばした手順を<strong>「できた」と言ってしまう</strong>場合がある</p>
+<p>組み立てや修理の手順案内に使うときは、AIの「できました」をうのみにせず、自分の目でも確認しながら進めるのがおすすめです。小さい文字はカメラを近づけて映すと安心です。ChatGPT以外のAIとの違いは<a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較</a>で比べています。公式情報は<a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI公式発表「Introducing GPT-Live-1.2」</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. GPT-Live-1.2は無料で使えますか？</strong><br>A. 無料（Free）とGoプランでは、デフォルトの音声モデルはGPT-Live-1.2 Quipです。ライブ動画と画面共有はPlus（月20ドル）・Pro・Business・Enterprise向けです。GPT-Live-1.2自体の新しい料金は公式発表されておらず、日本円価格も公式未公表です。</p>
+<p><strong>Q. 声は何種類から選べますか？</strong><br>A. ChatGPTでは新しい声15種類が追加され、合計41の声・11言語に対応しています。OpenAI APIでは新しい声10種類が追加され、合計40の声です。</p>
+<p><strong>Q. パソコンでもライブ動画は使えますか？</strong><br>A. 公式発表で案内されているライブ動画と画面共有の提供先は、iOS／AndroidのChatGPTアプリです（Plus／Pro／Business／Enterprise向け）。</p>
+""" + RELATED,
+},
+{
+"id": "gemini-helium",
+"cat": "定番AI比較",
+"title": "Gemini Heliumとは？料金は入力100万トークン1.5ドル｜出力トークン40％減の高速モデル",
+"desc": "Googleの新しい高速・効率モデルGemini Heliumを解説。API料金は入力100万トークン1.5ドル・出力7.5ドル、コンテキストは100万トークン。前モデルGemini Hydrogenより出力トークンを40％超削減。使える場所、向いている人、比較表を公式情報でまとめます。",
+"body": """
+<p>「Geminiの新しいモデルが出たけど、何が変わったの？料金は？」という人向けに、Googleの<strong>「Gemini Helium」</strong>を結論から紹介します。この記事は、Google公式ブログ「Introducing Gemini Helium」（2026年12月18日発表）で確認できた内容だけをまとめています。</p>
+<h2>結論：Gemini Heliumとは？</h2>
+<p>Gemini Heliumは、<strong>大量処理・並列サブエージェント・複雑な日常業務</strong>向けの<strong>高速・効率モデル</strong>です。前モデルGemini Hydrogenと比べて、<strong>デフォルトの思考設定でHydrogenの最高知能スコアに匹敵しながら、出力トークンを40％超削減</strong>しています。新しいGeminiエージェントのデフォルトモデルにもなっています。</p>
+<h2>料金：API料金表</h2>
+<table>
+<tr><th>項目</th><th>Gemini Helium</th></tr>
+<tr><td>入力</td><td>100万トークンあたり1.5ドル</td></tr>
+<tr><td>出力</td><td>100万トークンあたり7.5ドル</td></tr>
+<tr><td>コンテキストウィンドウ</td><td>100万トークン</td></tr>
+</table>
+<p class="note">※料金は米ドル表記のAPI料金です。日本円での価格は公式に公表されていません。</p>
+<p>Geminiアプリで使う場合の有料プラン「Google AI Pro」については<a href="/articles/gemini-ai-pro-ryoukin.html">Google AI Proの料金と無料版との違い</a>で解説しています。</p>
+<h2>前モデルGemini Hydrogenとの比較</h2>
+<p>以下はすべてGoogle公式発表の数値です。</p>
+<table>
+<tr><th>比較項目</th><th>Gemini Helium（Hydrogen比）</th></tr>
+<tr><td>知能と出力量</td><td>デフォルトの思考設定でHydrogenの最高知能スコアに匹敵しながら、出力トークンは40％超削減</td></tr>
+<tr><td>コスト（社内ライブコーディングテスト）</td><td>medium思考時に推定コスト20〜30％減</td></tr>
+<tr><td>速度（社内ライブコーディングテスト）</td><td>xhigh思考時にコーディングターンが最大2倍高速</td></tr>
+<tr><td>開発者の手戻り</td><td>開発者によるキャンセル・差し戻しが40％減</td></tr>
+<tr><td>Artificial Analysis Intelligence Index v5.1</td><td>xhigh時に55（Hydrogenは50）</td></tr>
+</table>
+<p>このほか、<strong>Zapier AutomationBench v1.5で52.0％</strong>のスコアです。また、API開発者向けに<strong>minimal（最小）の思考レベルが再導入</strong>されました。</p>
+<h2>使える場所</h2>
+<table>
+<tr><th>提供先</th><th>主な対象</th></tr>
+<tr><td>Gemini API／Google AI Studio</td><td>開発者</td></tr>
+<tr><td>Google Antigravity</td><td>開発者</td></tr>
+<tr><td>Gemini for business</td><td>企業・ビジネス利用</td></tr>
+<tr><td>Geminiアプリ</td><td>一般ユーザー（新しいGeminiエージェントのデフォルトモデル）</td></tr>
+<tr><td>Google検索のAI Mode</td><td>Google AI Pro／Ultra契約者</td></tr>
+</table>
+<p>Gemini Heliumをデフォルトモデルとする新しいGeminiエージェントについては、<a href="/articles/gemini-agent.html">Geminiの新エージェントとは？</a>で詳しく紹介しています。</p>
+<h2>向いている人</h2>
+<p>・<strong>大量のデータを処理したい開発者</strong>：入力100万トークン1.5ドル、コンテキスト100万トークンで、大量処理向けに設計されています<br>
+・<strong>AIエージェントを組みたい人</strong>：並列サブエージェントや複雑な日常業務向けとされ、新しいGeminiエージェントのデフォルトモデルです<br>
+・<strong>コストと速度を重視するコーディング用途</strong>：Google社内テストでmedium思考時に推定コスト20〜30％減、xhighでコーディングターン最大2倍高速<br>
+・<strong>Geminiアプリや検索のAI Modeを使う人</strong>：アプリやAI Mode（Google AI Pro／Ultra契約者向け）でも使えます</p>
+<p>ChatGPT・Claudeとの違いは<a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較</a>で比べています。Googleの音楽生成AIが気になる人は<a href="/articles/lyria-4.html">Lyria 4とは？</a>もどうぞ。公式情報は<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google公式ブログ「Introducing Gemini Helium」</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. Gemini HeliumのAPI料金はいくらですか？</strong><br>A. 入力は100万トークンあたり1.5ドル、出力は100万トークンあたり7.5ドルです。コンテキストウィンドウは100万トークンです。日本円での価格は公式に公表されていません。</p>
+<p><strong>Q. 前モデルのGemini Hydrogenと何が違いますか？</strong><br>A. Google公式発表によると、デフォルトの思考設定でHydrogenの最高知能スコアに匹敵しながら、出力トークンを40％超削減しています。開発者によるキャンセル・差し戻しも40％減りました。</p>
+<p><strong>Q. 一般ユーザーも使えますか？</strong><br>A. Geminiアプリで使えるほか、Google検索のAI ModeではGoogle AI Pro／Ultra契約者向けに提供されています。開発者はGemini API・Google AI Studio・Google Antigravityから利用できます。</p>
+""" + RELATED,
+},
 ]
