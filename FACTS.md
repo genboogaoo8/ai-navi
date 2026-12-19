@@ -232,3 +232,40 @@
 - API開発者向けに minimal（最小）の思考レベルを再導入
 - アフィリエイト: Googleに提携プログラムなし（通常リンクのみ、PRカードなし）
 - 掲載記事: gemini-helium（カテゴリ 定番AI比較）
+
+## 追記 2026-12-20: Claude クイックライト／ライブ翻訳（Anthropic）
+
+- 出典1: https://claude.com/resources/articles/talk-instead-of-type （Anthropic公式「Talk instead of type with Claude in more apps and languages」、発表 2026-12-17、確認日 **2026-12-20**、監督が公式確認）
+- 出典2: https://support.claude.com/en/articles/18981055 （公式ヘルプ「Use quick write in Claude Desktop」、更新 2026-12-18、確認日 2026-12-20）
+- 出典3: https://claude.com/changelog （2026-12-17分に quick write／ライブ翻訳／言語拡大を掲載）
+- クイックライト: Claudeデスクトップアプリのベータ機能。Mac／Windows／Linuxで有効化すると、ほぼすべてのアプリ・Webサイトで、カーソルのある場所にショートカットキーを押しながら話すと文字が入力される。言い直しは自動で整えられる（例「3時に会おう、いや4時で」が「4時に会おう」に）。別のショートカットでClaudeに文章作成・編集を依頼でき、選択した文章の書き換えも可能
+- プライバシー: 押している間だけ聞き取り、スクリーンショットは撮らない。未選択の画面テキストを読む必要がある場合は先に許可を求める（アプリ／サイトごとに常時許可も選択可）。音声は保存されない。リクエストと整え済み口述はテキストとして保存される。口述・依頼はモデル学習に使われない（安全レビューでフラグされた場合を除く）
+- 対象プラン: Free／Pro／Max／Ultra のベータ。Team／Enterprise はまだ対象外。ターミナルとパスワード欄では動作しない。管理対象PCではIT管理者の許可が必要な場合あり
+- ヘルプ詳細: 口述は2分で自動停止、Escでキャンセル（整形中は言ったまま入力）。リクエストと整え済み口述はチャット履歴に出ないが利用枠を消費する。設定は Settings > Desktop app の Quick write でキー変更・Clean up dictation のオンオフ等が可能。保存した口述は Settings > Privacy で確認・削除可
+- 言語拡大（全プラン）: 口述は60言語（従来23）、音声モードは50言語（従来15）。英語以外はベータ
+- ライブ翻訳: ベータ。iPhone／Android の Claude アプリで Pro／Max／Ultra 向け。1台のスマホを共有し、相手の言語へ音声で翻訳し合える。音声モードの全50言語に対応。相手に翻訳中であることを伝えること、重要な内容は再確認すること（誤りがあり得る）と公式が注意
+- 音声モードのタスク実行: 音声でプレゼン作成・ドキュメント作成・スプレッドシート更新などを依頼し、話し続けながら作業させられる。対象は Pro／Max／Ultra／Team
+- 始め方: デスクトップアプリをダウンロード／更新し、設定でクイックライトをオンにする。ライブ翻訳はモバイルアプリを更新し、チャットで「フランス語を話す人と会話したい」等と頼む
+- Claude料金（既存FACTS確認済み、2026-12-08 claude.com/pricing）: Free 0ドル、Pro 月$20（年払い換算 月$17）、Max 月$100から、Ultra 月$200。**クイックライト単体の料金は公式案内なし**（プラン内機能として紹介し、追加料金があるとは書かない）
+- **日本語が口述60言語に含まれるかは公式発表本文では未確認**（記事では断定しない）
+- アフィリエイト: Anthropicに提携カードなし（通常リンクのみ、PRカードなし）
+- 掲載記事: claude-quick-write
+
+## 追記 2026-12-20: ChatGPT for Marketing（OpenAI）
+
+- 出典: https://openai.com/index/market-beyond-your-means/ （OpenAI公式発表「Market beyond your means」、確認日 **2026-12-20**、監督が公式確認。二次報道では2026-12-18発表）
+- 概要: マーケティング業務向けの仕組み「ChatGPT for Marketing」を発表。新しいMarketingプラグインが、すでに使っているツールとChatGPTをつなぎ、顧客リサーチ・ブランドガイドライン・過去のキャンペーンを参照して、次のキャンペーンの企画・制作・効果測定を支援する
+- プラグインの学習: 開始時に、ガイド・テンプレート・デザインシステム・リサーチ等「文脈がどこにあるか」を示すと、プラグインを使うたびに適切な文脈を取り込み、ブランドに沿った一貫した成果物を支援する
+- 連携の6段階（公式発表に名前が挙がった例）:
+  1. ブランドガイドラインと素材: Dropbox／Brandfolder で承認済み商品写真を探す、Notion でボイスガイド確認、Slack でチームの決定事項を把握
+  2. 顧客・市場リサーチ: Ahrefs／Profound の検索動向と SurveyMonkey の回答を比較、Exa／Tinyfish で競合の答え方を確認
+  3. 企画とブリーフ作成: Asana／Airtable／Hightouch／monday.com のローンチ計画から始め、Gamma／Beautiful.ai でレビュー用ピッチに
+  4. ビジュアルとLPのデザイン: Adobe Creative Cloud／Canva／Figma で広告案、Replit／Lovable でクリック先ページのモックアップ
+  5. 動画・音声・広告の制作: Higgsfield／Magnific で新しいオープニング、CapCut／vidIQ／Adobe Express／Remotion で短縮版、Suno でサウンドトラック
+  6. チャネル管理と効果測定: ActiveCampaign／Salesforce Marketing Cloud／HubSpot でメール下書き、Postiz でSNS投稿、Adobe Customer Journey Analytics／Supermetrics で公開後の結果比較
+  - 公式ページの連携一覧画像には上記のほか Mailchimp／Shopify／Runway／HeyGen／Descript／Framer／Brandwatch／Meltwater／Semrush／Smartsheet 等も掲載
+- 始め方（公式の3ステップ）: ①MarketingプラグインをChatGPTにインストール ②ツールと連携 ③マーケティングSpaceにブランドのアイデンティティを構築（ガイド・テンプレート・過去キャンペーンの場所を伝え、見つけた内容を確認して保存するものを選ぶ）
+- **対象プラン: 公式発表本文では「プラン・地域・ワークスペース設定により異なる。管理者向け制御はヘルプセンター参照」とのみ案内。具体的なプラン名は公式発表で未確認のため記事に書かない**
+- **料金: プラグイン単体の料金は公式発表に記載なし＝UNCONFIRMED**（記事では「単体料金は公式発表では明示されていない」と明記し、無料・有料とも断定しない）
+- アフィリエイト: OpenAIに提携プログラムなし（通常リンクのみ、PRカードなし）
+- 掲載記事: chatgpt-for-marketing

@@ -1122,4 +1122,119 @@ ARTICLES = [
 <p><strong>Q. 一般ユーザーも使えますか？</strong><br>A. Geminiアプリで使えるほか、Google検索のAI ModeではGoogle AI Pro／Ultra契約者向けに提供されています。開発者はGemini API・Google AI Studio・Google Antigravityから利用できます。</p>
 """ + RELATED,
 },
+{
+"id": "claude-quick-write",
+"cat": "定番AI比較",
+"title": "Claudeの新機能クイックライトとは？話すだけで入力できる使い方｜音声入力60言語・無料プラン対応",
+"desc": "Claudeデスクトップアプリの新機能クイックライトを解説。キーを押しながら話すとほぼ全アプリのカーソル位置に入力でき、文章の下書き・書き換えも音声で依頼可能。ベータは無料プラン含むFree／Pro／Max／Ultra向け。口述60言語・音声モード50言語・ライブ翻訳も公式情報でまとめます。",
+"body": """
+<p>「キーボードで打つより、話して入力したい」という人向けに、Claudeデスクトップアプリの新機能<strong>「クイックライト（quick write）」</strong>を結論から紹介します。この記事は、Anthropic公式発表「Talk instead of type with Claude in more apps and languages」（2026年12月17日発表）と公式ヘルプで確認できた内容だけをまとめています。</p>
+<h2>結論：クイックライトとは？</h2>
+<p>クイックライトは、<strong>Claudeデスクトップアプリのベータ機能</strong>です。Mac／Windows／Linuxで有効にすると、<strong>ほぼすべてのアプリやWebサイトで、カーソルのある場所にショートカットキーを押しながら話すだけで文字が入力</strong>されます。言い直しは自動で整えられ、たとえば「3時に会おう、いや4時で」と話すと「4時に会おう」と入力されます。</p>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>提供元</td><td>Anthropic</td></tr>
+<tr><td>発表日</td><td>2026年12月17日</td></tr>
+<tr><td>提供形態</td><td>Claudeデスクトップアプリのベータ機能</td></tr>
+<tr><td>対応OS</td><td>Mac／Windows／Linux</td></tr>
+<tr><td>入力できる場所</td><td>ほぼすべてのアプリ・Webサイトのカーソル位置（ターミナルとパスワード欄を除く）</td></tr>
+<tr><td>対象プラン</td><td>Free／Pro／Max／Ultra（ベータ）。Team／Enterpriseはまだ対象外</td></tr>
+<tr><td>クイックライト単体の料金</td><td>公式案内なし（プラン内の機能として紹介）</td></tr>
+</table>
+<h2>クイックライトでできること</h2>
+<table>
+<tr><th>機能</th><th>内容</th></tr>
+<tr><td>①口述入力</td><td>ショートカットキーを押しながら話すと、カーソル位置に文字が入力されます。言い直しは自動で整えられます</td></tr>
+<tr><td>②文章作成・下書き</td><td>別のショートカットでClaudeに文章作成を依頼できます（例：「木曜で大丈夫、でも2時でもいい？と伝えて」と話して返信文を作らせる）</td></tr>
+<tr><td>③選択した文章の書き換え</td><td>文章を選択して、短くする・やさしい言い回しにするなどの書き換えを声で依頼できます</td></tr>
+</table>
+<h2>使い方：始め方と設定</h2>
+<p>1. <strong>Claudeデスクトップアプリをダウンロード／更新する</strong><br>
+2. <strong>設定でクイックライトをオンにする</strong>：公式ヘルプによると、Settings &gt; Desktop app の <strong>Quick write</strong> で、ショートカットキーの変更や <strong>Clean up dictation（口述の自動整え）</strong>のオン／オフなどを設定できます<br>
+3. <strong>入力したい場所にカーソルを置き、キーを押しながら話す</strong></p>
+<p class="note">※口述は<strong>2分で自動停止</strong>します。<strong>Escキーでキャンセル</strong>できます（整形中にキャンセルした場合は、言ったままの内容が入力されます）。</p>
+<h2>対象プランと注意点</h2>
+<table>
+<tr><th>プラン</th><th>料金（claude.com/pricing、2026年12月8日確認）</th><th>クイックライト（ベータ）</th></tr>
+<tr><td>Free</td><td>0ドル</td><td>対象</td></tr>
+<tr><td>Pro</td><td>月20ドル（年払い換算 月17ドル）</td><td>対象</td></tr>
+<tr><td>Max</td><td>月100ドルから</td><td>対象</td></tr>
+<tr><td>Ultra</td><td>月200ドル</td><td>対象</td></tr>
+<tr><td>Team／Enterprise</td><td>本記事では未記載（公式サイトで確認）</td><td>まだ対象外</td></tr>
+</table>
+<p class="note">※金額は米ドル表記です。クイックライト単体の料金は公式に案内されていません。プランごとの違いは<a href="/articles/claude-ryoukin.html">Claudeの料金プラン解説</a>をご覧ください。</p>
+<p>・<strong>ターミナルとパスワード欄では動作しません</strong><br>
+・<strong>会社などの管理対象PC</strong>では、IT管理者の許可が必要な場合があります<br>
+・クイックライトでのリクエストと整え済みの口述はチャット履歴には表示されませんが、<strong>利用枠は消費</strong>します</p>
+<h2>プライバシー：音声は保存されない</h2>
+<p>・<strong>キーを押している間だけ</strong>聞き取ります。<strong>スクリーンショットは撮りません</strong><br>
+・選択していない画面上のテキストを読む必要がある場合は、<strong>先に許可を求めます</strong>（アプリ／サイトごとに常に許可することも選べます）<br>
+・<strong>音声は保存されません</strong>。リクエストと整え済みの口述はテキストとして保存され、<strong>Settings &gt; Privacy で確認・削除</strong>できます<br>
+・口述や依頼の内容は<strong>モデルの学習に使われません</strong>（安全レビューでフラグされた場合を除く）</p>
+<h2>同時発表：60言語の口述・ライブ翻訳・音声でのタスク実行</h2>
+<table>
+<tr><th>発表内容</th><th>公式確認できた内容</th><th>対象</th></tr>
+<tr><td>言語の拡大</td><td>口述が<strong>60言語</strong>（従来23）、音声モードが<strong>50言語</strong>（従来15）に。英語以外はベータ</td><td>全プラン</td></tr>
+<tr><td>ライブ翻訳（ベータ）</td><td>iPhone／AndroidのClaudeアプリで、1台のスマホを共有して相手の言語へ音声で翻訳し合える。音声モードの全50言語に対応</td><td>Pro／Max／Ultra</td></tr>
+<tr><td>音声モードのタスク実行</td><td>音声でプレゼン作成・ドキュメント作成・スプレッドシート更新などを依頼し、話し続けながら作業させられる</td><td>Pro／Max／Ultra／Team</td></tr>
+</table>
+<p class="note">※日本語が口述の60言語に含まれるかどうかは、公式発表本文では個別の言語一覧を確認できていないため、本記事では断定しません。</p>
+<p>ライブ翻訳は、モバイルアプリを更新し、チャットで「フランス語を話す人と会話したい」などと頼むと始められます。公式は、<strong>相手に翻訳中であることを伝えること</strong>、<strong>翻訳には誤りがあり得るため重要な内容は再確認すること</strong>を注意として挙げています。</p>
+<p>ClaudeのOutlook連携が気になる人は<a href="/articles/claude-outlook.html">Claude for Outlookとは？</a>、ChatGPT・Geminiとの違いは<a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較</a>、無料で使えるAIをまとめて知りたい人は<a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a>もどうぞ。公式情報は<a href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener">Anthropic公式発表「Talk instead of type with Claude in more apps and languages」</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. クイックライトは無料プランで使えますか？</strong><br>A. はい。ベータの対象はFree（無料）／Pro／Max／Ultraです。Team／Enterpriseはまだ対象外です。クイックライト単体の料金は公式に案内されていませんが、利用枠は消費します。</p>
+<p><strong>Q. 対応OSと使えない場所は？</strong><br>A. Claudeデスクトップアプリ（Mac／Windows／Linux）で使えます。ほぼすべてのアプリ・Webサイトで入力できますが、ターミナルとパスワード欄では動作しません。管理対象PCではIT管理者の許可が必要な場合があります。</p>
+<p><strong>Q. 日本語で使えますか？</strong><br>A. 口述は60言語（従来23）に拡大し、英語以外はベータです。ただし、個別の対応言語の一覧は公式発表本文では確認できていないため、日本語が含まれるかは本記事では断定しません。アプリ内の設定や公式ヘルプでご確認ください。</p>
+""" + RELATED,
+},
+{
+"id": "chatgpt-for-marketing",
+"cat": "ChatGPT入門",
+"title": "ChatGPT for Marketingとは？マーケティング用プラグインの使い方｜連携6分野と始め方3ステップ",
+"desc": "OpenAIの新発表ChatGPT for Marketingを解説。Marketingプラグインがブランドガイドライン・顧客リサーチ・過去のキャンペーンを参照し、企画から効果測定まで支援。連携ツールの6分野と始め方3ステップを公式情報でまとめます。対象プランや単体料金は公式発表で明示されていない点も明記。",
+"body": """
+<p>「ChatGPTをマーケティング業務にもっと使いたい」という人向けに、OpenAIの<strong>「ChatGPT for Marketing」</strong>を結論から紹介します。この記事は、OpenAI公式発表「Market beyond your means」で確認できた内容だけをまとめています。</p>
+<h2>結論：ChatGPT for Marketingとは？</h2>
+<p>ChatGPT for Marketingは、マーケティング業務向けの仕組みです。新しい<strong>Marketingプラグイン</strong>が、すでに使っているツールとChatGPTをつなぎ、<strong>顧客リサーチ・ブランドガイドライン・過去のキャンペーン</strong>を参照して、<strong>次のキャンペーンの企画・制作・効果測定</strong>を支援します。</p>
+<p>最初にガイド・テンプレート・デザインシステム・リサーチなど<strong>「文脈がどこにあるか」</strong>を示しておくと、プラグインを使うたびに適切な文脈を取り込み、<strong>ブランドに沿った一貫した成果物</strong>づくりを支援します。</p>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>提供元</td><td>OpenAI</td></tr>
+<tr><td>中心となる機能</td><td>ChatGPTのMarketingプラグイン</td></tr>
+<tr><td>参照するもの</td><td>顧客リサーチ、ブランドガイドライン、過去のキャンペーン</td></tr>
+<tr><td>支援する範囲</td><td>キャンペーンの企画・制作・効果測定</td></tr>
+<tr><td>対象プラン</td><td>「プラン・地域・ワークスペース設定により異なる」とのみ案内（具体的なプラン名は公式発表で明示なし）</td></tr>
+<tr><td>プラグイン単体の料金</td><td>公式発表で明示なし</td></tr>
+</table>
+<h2>連携できるツール：6分野</h2>
+<p>公式発表では、キャンペーンの流れに沿って次の6段階で連携例が紹介されています（ツール名は公式発表に挙がった例です）。</p>
+<table>
+<tr><th>分野</th><th>連携ツールの例</th><th>使い方のイメージ</th></tr>
+<tr><td>①ブランドガイドラインと素材</td><td>Dropbox／Brandfolder／Notion／Slack</td><td>承認済みの商品写真を探す、ボイスガイドを確認する、チームの決定事項を把握する</td></tr>
+<tr><td>②顧客・市場リサーチ</td><td>Ahrefs／Profound／SurveyMonkey／Exa／Tinyfish</td><td>検索動向とアンケート回答を比較する、競合の答え方を確認する</td></tr>
+<tr><td>③企画とブリーフ作成</td><td>Asana／Airtable／Hightouch／monday.com／Gamma／Beautiful.ai</td><td>ローンチ計画から始めて、レビュー用のピッチ資料にまとめる</td></tr>
+<tr><td>④ビジュアルとLPのデザイン</td><td>Adobe Creative Cloud／Canva／Figma／Replit／Lovable</td><td>広告案を作る、クリック先ページのモックアップを作る</td></tr>
+<tr><td>⑤動画・音声・広告の制作</td><td>Higgsfield／Magnific／CapCut／vidIQ／Adobe Express／Remotion／Suno</td><td>新しいオープニングや短縮版の動画を作る、サウンドトラックを作る</td></tr>
+<tr><td>⑥チャネル管理と効果測定</td><td>ActiveCampaign／Salesforce Marketing Cloud／HubSpot／Postiz／Adobe Customer Journey Analytics／Supermetrics</td><td>メールを下書きする、SNS投稿を用意する、公開後の結果を比較する</td></tr>
+</table>
+<p>Gammaなどのスライド作成AIについては<a href="/articles/ai-slide-hikaku.html">AIスライド作成ツール比較</a>で詳しく紹介しています。</p>
+<h2>始め方：公式の3ステップ</h2>
+<p>1. <strong>MarketingプラグインをChatGPTにインストールする</strong><br>
+2. <strong>普段使っているツールと連携する</strong><br>
+3. <strong>マーケティングSpaceにブランドのアイデンティティを構築する</strong>：ガイド・テンプレート・過去キャンペーンの場所を伝え、見つかった内容を確認して、保存するものを選びます</p>
+<p>ChatGPTをまだ使い慣れていない人は、先に<a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方と料金プラン</a>で基本を押さえておくとスムーズです。</p>
+<h2>料金と対象プラン</h2>
+<p>公式発表では、利用できるかどうかは<strong>「プラン・地域・ワークスペース設定により異なる」</strong>とのみ案内されています。<strong>具体的な対象プラン名と、Marketingプラグイン単体の料金は公式発表では明示されていません</strong>。無料とも有料とも断定できないため、ChatGPT内の案内をご確認ください。管理者向けの制御については、OpenAIのヘルプセンターを参照するよう案内されています。</p>
+<p class="note">※ChatGPT自体の料金プラン（Free・Go・Plusなど）は<a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方と料金プラン</a>で解説しています。</p>
+<h2>向いている人</h2>
+<p>・<strong>少人数のマーケティングチーム</strong>：リサーチ・企画・制作・配信・測定を、普段のツールとつないだChatGPTでまとめて進められます<br>
+・<strong>ブランドの文言をそろえたい人</strong>：ブランドガイドラインや過去のキャンペーンを参照し、一貫した成果物づくりを支援します<br>
+・<strong>調査から測定までを1か所で進めたい人</strong>：6分野のツールと連携し、キャンペーンの流れに沿って作業できます</p>
+<p>AIでSEO記事を作りたい人は<a href="/articles/value-ai-writer.html">Value AI Writerとは？SEO記事生成AIの使い方</a>、ChatGPT以外のAIとの違いは<a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較</a>もどうぞ。公式情報は<a href="https://openai.com/index/market-beyond-your-means/" target="_blank" rel="noopener">OpenAI公式発表「Market beyond your means」</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. ChatGPT for Marketingで何ができますか？</strong><br>A. Marketingプラグインが普段使っているツールとChatGPTをつなぎ、顧客リサーチ・ブランドガイドライン・過去のキャンペーンを参照して、次のキャンペーンの企画・制作・効果測定を支援します。</p>
+<p><strong>Q. 料金はいくらですか？</strong><br>A. Marketingプラグイン単体の料金は公式発表では明示されていません。無料とも有料とも断定できないため、ChatGPT内の案内をご確認ください。</p>
+<p><strong>Q. 誰が使えますか？</strong><br>A. 公式発表では「プラン・地域・ワークスペース設定により異なる」と案内されており、具体的な対象プラン名は明示されていません。管理者向けの制御はOpenAIのヘルプセンターを参照するよう案内されています。</p>
+""" + RELATED,
+},
 ]

@@ -5,7 +5,7 @@ import os, re, json, html
 BASE = "https://ai-navi-navy.vercel.app"
 SITE = "AIつかい方ナビ"
 OUT = os.path.dirname(os.path.abspath(__file__))
-DATE = "2026-12-19"
+DATE = "2026-12-20"
 VERIFICATION_TAGS = '<meta name="google-site-verification" content="7aX5PGTdnBzfcar3EX6zoYTTGO7PbUatJPL04Cs2_Oo" />'
 
 ADSENSE_HEAD = """<meta name="google-adsense-account" content="ca-pub-1647533670896139">
