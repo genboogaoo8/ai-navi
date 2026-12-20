@@ -269,3 +269,13 @@
 - **料金: プラグイン単体の料金は公式発表に記載なし＝UNCONFIRMED**（記事では「単体料金は公式発表では明示されていない」と明記し、無料・有料とも断定しない）
 - アフィリエイト: OpenAIに提携プログラムなし（通常リンクのみ、PRカードなし）
 - 掲載記事: chatgpt-for-marketing
+
+## 追記 2026-12-21: Skydive Windows対応（OpenAI）
+- 出典: https://openai.com/index/meet-skydive/ （OpenAI公式「Meet Skydive」、確認日 2026-12-21、監督が公式確認）
+- 更新: 2026-12-18付の更新文で「Skydive is now available in the ChatGPT desktop app for Windows」と明記。Mac版（2026-12-14発表）に続くWindows対応
+- 注意: 公式の更新文はWindows対応の追加のみ。Windows版の対象プラン・地域を改めて明示していない。Mac版発表時の対象は Pro（EEA・英国・スイスを除く全地域）と Business Premium（全世界）。記事ではWindows版の対象をMac版と同一と断定せず、その旨を明記する
+- 二次情報で見かけた Windows の最低バージョン、Plus向け無料トライアル、Windows固有ショートカット等は公式発表本文で確認できていないため記事に書かない
+- 既存確認済み（同公式ページ）: 従来のComputer Useより10倍超速い、応答はDefaultで17倍／Fastestで26倍、OSWorld 2.1で1タスク約2分（従来約11分、人間の中央値1.6時間）、利用枠を全てSkydiveに使った場合 Pro100=週5時間／Pro200=週10時間／Pro500 Default=週25時間・Fastest=週2.7時間／Business Premium=週5時間、画面画像・映像・マイク音声は保存されない、送信や完全削除の前に一時停止して確認を求める場合あり
+- 料金: Skydive単体の追加料金なし（ChatGPT/Codexの利用枠から消費）。Proは月$100/$200/$500（既存FACTS）。JPYは UNCONFIRMED
+- アフィリエイト: OpenAIに提携プログラムなし（通常リンクのみ、PRカードなし）
+- 掲載記事: chatgpt-skydive-windows

@@ -1237,4 +1237,71 @@ ARTICLES = [
 <p><strong>Q. 誰が使えますか？</strong><br>A. 公式発表では「プラン・地域・ワークスペース設定により異なる」と案内されており、具体的な対象プラン名は明示されていません。管理者向けの制御はOpenAIのヘルプセンターを参照するよう案内されています。</p>
 """ + RELATED,
 },
+{
+"id": "chatgpt-skydive-windows",
+"cat": "話題のAIエージェント",
+"title": "ChatGPTのSkydiveがWindows対応｜12月18日に追加、使い方と対象プランの注意点【2026年版】",
+"desc": "OpenAIは2026年12月18日、SkydiveがChatGPTデスクトップアプリのWindows版に対応したと公式発表。追加料金なしで既存の利用枠から消費。Windows版の対象プラン・地域は改めて明示されていないため、確認方法と使い方、注意点を公式情報だけでまとめます。",
+"body": """
+<p>OpenAIは2026年12月18日、公式ページ「Meet Skydive」の更新で、<strong>SkydiveがChatGPTデスクトップアプリのWindows版でも使えるようになった</strong>と発表しました。Skydiveは、声や文字で指示するとAIが画面を見ながらクリック・入力・アプリ間の移動をリアルタイムで行う機能で、Mac版は2026年12月14日に発表されています。この記事では、OpenAI公式ページで確認できた内容だけをまとめます。</p>
+<h2>結論：Windows版Skydiveの料金・対象・使い方</h2>
+<table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>Windows対応</td><td>2026年12月18日付の公式更新文で、ChatGPTデスクトップアプリのWindows版に対応したと明記</td></tr>
+<tr><td>料金</td><td>Skydive単体の追加料金なし。既存のChatGPTとCodexの利用枠から消費</td></tr>
+<tr><td>対象プラン・地域</td><td><strong>Windows版については公式更新文で改めて明示されていません</strong>（Mac版発表時の対象はPro〔EEA・英国・スイスを除く全地域〕とBusiness Premium〔全世界〕）</td></tr>
+<tr><td>使い方</td><td>ChatGPTデスクトップアプリを最新版に更新し、アプリ内にSkydiveが表示される場合はアイコンから開始</td></tr>
+</table>
+<p class="note">※Windows版の対象プラン・地域は公式更新文では改めて明示されていないため、アプリ内の表示と公式ヘルプで確認してください。Mac版と同じ条件とは限りません。</p>
+<h2>料金：追加料金なし、既存の利用枠から消費</h2>
+<p>Skydive自体に追加料金はかかりません。既存のChatGPTとCodexの利用枠から消費される仕組みです。全枠をSkydiveに使った場合の週あたりの利用可能時間は、公式ページで次のように示されています。</p>
+<table>
+<tr><th>プラン</th><th>月額（米国価格）</th><th>Skydiveの利用可能時間（週あたり）</th></tr>
+<tr><td>Pro 100</td><td>月100ドル</td><td>週5時間</td></tr>
+<tr><td>Pro 200</td><td>月200ドル</td><td>週10時間</td></tr>
+<tr><td>Pro 500（Default）</td><td>月500ドル</td><td>週25時間</td></tr>
+<tr><td>Pro 500（Fastest）</td><td>月500ドル</td><td>週2.7時間</td></tr>
+<tr><td>Business Premium</td><td>—</td><td>週5時間</td></tr>
+</table>
+<p class="note">※日本円価格は公式未公表のため、ドル表記のみにしています。ChatGPTの各プランの料金は<a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方と料金プラン</a>で解説しています。</p>
+<h2>対象プラン：Windows版は「アプリ内の表示」で確認を</h2>
+<p>Mac版の発表時、Skydiveの対象は<strong>Proユーザー（EEA・英国・スイスを除く全地域）とBusiness Premiumユーザー（全世界）</strong>とされていました。一方、12月18日の更新文はWindows対応の追加を伝えるもので、<strong>Windows版の対象プラン・地域は改めて明示されていません</strong>。</p>
+<p>そのため、Windows版の対象がMac版と同じかどうかは公式情報からは断定できません。自分のアカウントで使えるかどうかは、ChatGPTデスクトップアプリ内の表示とOpenAIの公式ヘルプで確認するのが確実です。</p>
+<h2>Mac版とWindows版：分かっていること・未確認のこと</h2>
+<table>
+<tr><th>項目</th><th>Mac版</th><th>Windows版</th></tr>
+<tr><td>提供開始</td><td>2026年12月14日発表</td><td>2026年12月18日付の公式更新文で対応を明記</td></tr>
+<tr><td>対象プラン・地域</td><td>Pro（EEA・英国・スイスを除く全地域）とBusiness Premium（全世界）</td><td>公式更新文では改めて明示なし（アプリ内表示・公式ヘルプで確認）</td></tr>
+<tr><td>追加料金</td><td>なし（既存の利用枠から消費）</td><td>なし（既存の利用枠から消費）</td></tr>
+<tr><td>開始方法</td><td>デスクトップアプリ左下、プロフィールの右にある新しいアイコンをクリック</td><td>Windows版固有の手順は公式更新文に記載なし</td></tr>
+<tr><td>停止方法</td><td>停止ボタン、Escapeキー2回、開始と同じショートカット</td><td>Windows版固有の案内は公式更新文に記載なし</td></tr>
+</table>
+<p>Skydiveの機能や仕組みをもっと詳しく知りたい人は、Mac版発表時の内容をまとめた<a href="/articles/chatgpt-skydive.html">ChatGPTの新機能Skydiveとは？</a>の記事もあわせてご覧ください。</p>
+<h2>使い方：Windowsで始めるときの流れ</h2>
+<p>Mac版では、公式が「デスクトップアプリ左下のプロフィールの右にある新しいアイコンをクリック」して開始すると案内しています。Windows版固有の手順は公式更新文に書かれていないため、次の流れを目安にしてください。</p>
+<p>1. <strong>ChatGPTデスクトップアプリ（Windows版）を最新版に更新する</strong><br>
+2. <strong>アプリ内にSkydiveが表示されているか確認する</strong>：表示される場合は、そのアイコンから開始する形になります<br>
+3. <strong>声や文字で指示する</strong>：AIが画面を見ながらクリック・入力・アプリ間の移動をリアルタイムで行います<br>
+4. <strong>表示されない場合</strong>：対象外か、展開途中（順次提供中）の可能性があります。OpenAIの公式ヘルプを確認してください</p>
+<p>停止は、公式ページで画面上の停止ボタン、Escapeキーを2回、または開始と同じショートカットと案内されています。操作中にマウスを動かすと<strong>ユーザーの入力が優先</strong>されます。ChatGPT自体をまだ使っていない人は、先に<a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方</a>で基本を押さえておくとスムーズです。</p>
+<h2>速さ：従来のコンピュータ操作との比較</h2>
+<table>
+<tr><th></th><th>従来のChatGPTコンピュータ操作</th><th>Skydive</th></tr>
+<tr><td>全体の速さ</td><td>基準</td><td>10倍超速い</td></tr>
+<tr><td>応答時間</td><td>基準</td><td>Defaultで17倍、Fastestで26倍速い</td></tr>
+<tr><td>OSWorld 2.1（1タスクあたり）</td><td>約11分</td><td>約2分</td></tr>
+</table>
+<p class="note">※参考として、OSWorld 2.1のタスクを人間がこなす場合の中央値は1.6時間と公式ページで示されています。</p>
+<h2>プライバシーと安全面の注意点</h2>
+<p>・<strong>画面や音声は保存されない</strong>：Skydiveアプリの画面画像・映像・マイク音声は保存・保持されません<br>
+・<strong>例外</strong>：安全チェックで問題が検出された場合は、プロンプトや発話の文字起こし、画面内容のテキスト要約、操作記録が保持される場合があります<br>
+・<strong>確認のための一時停止</strong>：メッセージの送信やファイルの完全削除など一部の操作の前には、一時停止して確認を求めます<br>
+・<strong>いつでも止められる</strong>：停止ボタン、Escapeキー2回、開始と同じショートカットで停止でき、マウスを動かすとユーザーの入力が優先されます</p>
+<p>公式情報は<a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI公式「Meet Skydive」</a>で確認できます。</p>
+<h2>よくある質問</h2>
+<p><strong>Q. SkydiveはWindowsで使えますか？</strong><br>A. はい。2026年12月18日付の公式更新文で、ChatGPTデスクトップアプリのWindows版でも利用可能になったと明記されています。アプリを最新版に更新し、アプリ内の表示を確認してください。</p>
+<p><strong>Q. Skydiveの料金はいくらですか？</strong><br>A. Skydive単体の追加料金はありません。既存のChatGPTとCodexの利用枠から消費されます。Proは月100ドル・200ドル・500ドルの3階層で、日本円価格は公式未公表です。</p>
+<p><strong>Q. Windows版の対象プランは？</strong><br>A. Windows版の対象プラン・地域は公式更新文では改めて明示されていません。Mac版発表時の対象はPro（EEA・英国・スイスを除く全地域）とBusiness Premium（全世界）でしたが、Windows版も同じとは断定できないため、アプリ内の表示と公式ヘルプで確認してください。</p>
+""" + RELATED,
+},
 ]
