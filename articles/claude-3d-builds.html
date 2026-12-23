@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light dark"/>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#161d27" media="(prefers-color-scheme: dark)"/>
+<title>Claude 3D Buildsとは？使い方と料金｜Pro月20ドルから使える3Dモデル作成ベータ【2026年版】 | AIつかい方ナビ</title>
+<meta name="google-site-verification" content="7aX5PGTdnBzfcar3EX6zoYTTGO7PbUatJPL04Cs2_Oo" />
+<meta name="google-adsense-account" content="ca-pub-1647533670896139">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1647533670896139" crossorigin="anonymous"></script>
+<meta name="description" content="Anthropicが2026年12月21日にベータ公開したClaude 3D Buildsを解説。対象はPro月20ドル／Max月100ドルから／Ultra月200ドル。文章・写真・スケッチから3Dモデルを作り、物理シミュレーションで試して3Dプリント用に書き出す流れと始め方を公式情報でまとめます。"/>
+<link rel="canonical" href="https://ai-navi-navy.vercel.app/articles/claude-3d-builds.html"/>
+<meta property="og:type" content="article"/><meta property="og:site_name" content="AIつかい方ナビ"/>
+<meta property="og:title" content="Claude 3D Buildsとは？使い方と料金｜Pro月20ドルから使える3Dモデル作成ベータ【2026年版】"/><meta property="og:description" content="Anthropicが2026年12月21日にベータ公開したClaude 3D Buildsを解説。対象はPro月20ドル／Max月100ドルから／Ultra月200ドル。文章・写真・スケッチから3Dモデルを作り、物理シミュレーションで試して3Dプリント用に書き出す流れと始め方を公式情報でまとめます。"/>
+<meta property="og:url" content="https://ai-navi-navy.vercel.app/articles/claude-3d-builds.html"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claude 3D Buildsとは？使い方と料金｜Pro月20ドルから使える3Dモデル作成ベータ【2026年版】", "description": "Anthropicが2026年12月21日にベータ公開したClaude 3D Buildsを解説。対象はPro月20ドル／Max月100ドルから／Ultra月200ドル。文章・写真・スケッチから3Dモデルを作り、物理シミュレーションで試して3Dプリント用に書き出す流れと始め方を公式情報でまとめます。", "mainEntityOfPage": "https://ai-navi-navy.vercel.app/articles/claude-3d-builds.html", "author": {"@type": "Organization", "name": "AIつかい方ナビ"}, "publisher": {"@type": "Organization", "name": "AIつかい方ナビ"}, "datePublished": "2026-12-24", "dateModified": "2026-12-24"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://ai-navi-navy.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "定番AI比較", "item": "https://ai-navi-navy.vercel.app/#cat-hikaku"}, {"@type": "ListItem", "position": 3, "name": "Claude 3D Buildsとは？使い方と料金｜Pro月20ドルから使える3Dモデル作成ベータ【2026年版】", "item": "https://ai-navi-navy.vercel.app/articles/claude-3d-builds.html"}]}</script>
+<style>
+:root{
+--bg:#f6f7f9;--surface:#fff;--surface-2:#f0f4fa;--ink:#1b2430;--sub:#4a5565;--line:#e1e6ed;
+--brand:#1d5fd6;--brand-ink:#163f8f;--brand-soft:#e8f0fd;--accent:#e8590c;
+--btn-bg:#1d5fd6;--btn-ink:#fff;--btn-bg-h:#174bb0;
+--pr-bg:#fff1dc;--pr-ink:#8a4500;--tag-bg:#eef2f8;--tag-ink:#26364d;
+--th-bg:#eef3fb;--zebra:#fafbfd;--q-bg:#1d5fd6;--a-bg:#e8590c;--badge-ink:#fff;
+--hero-bg:linear-gradient(160deg,#eaf1ff 0%,#f6f7f9 60%,#fdf3ea 100%);
+--foot-bg:#111a27;--foot-ink:#c3ccd8;--foot-head:#fff;
+--shadow:0 1px 2px rgba(16,24,40,.05),0 4px 14px rgba(16,24,40,.06);
+}
+@media(prefers-color-scheme:dark){:root{
+--bg:#0e131a;--surface:#161d27;--surface-2:#1b2533;--ink:#e8edf3;--sub:#b6c1ce;--line:#2a3442;
+--brand:#8db8ff;--brand-ink:#d3e3ff;--brand-soft:#1c2a42;--accent:#ffa45c;
+--btn-bg:#8db8ff;--btn-ink:#0b1320;--btn-bg-h:#a9caff;
+--pr-bg:#3b2a12;--pr-ink:#ffd59a;--tag-bg:#223044;--tag-ink:#e3ebf6;
+--th-bg:#1f2b3c;--zebra:#19212c;--q-bg:#8db8ff;--a-bg:#ffa45c;--badge-ink:#0b1320;
+--hero-bg:linear-gradient(160deg,#142036 0%,#0e131a 60%,#21180f 100%);
+--foot-bg:#0a0e14;--foot-ink:#b6c1ce;--foot-head:#fff;
+--shadow:none;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.85;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+a{color:var(--brand)}
+a:hover{text-decoration:none}
+img{max-width:100%}
+.container{max-width:1080px;margin:0 auto;padding:0 16px}
+/* header */
+.site-header{position:sticky;top:0;z-index:30;background:var(--surface);border-bottom:1px solid var(--line)}
+.site-header .bar{display:flex;align-items:center;gap:12px;height:56px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:1.08rem;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.logo .mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--btn-bg);color:var(--btn-ink);font-size:.8rem;font-weight:900}
+.logo .nm{color:var(--brand)}
+.gnav{display:flex;gap:6px;overflow-x:auto;padding:0 16px 10px;margin:0 -16px;scrollbar-width:none}
+.gnav::-webkit-scrollbar{display:none}
+.gnav a{flex:none;color:var(--tag-ink);background:var(--tag-bg);text-decoration:none;font-size:.82rem;font-weight:700;padding:5px 12px;border-radius:999px;line-height:1.5}
+.gnav a:hover{background:var(--brand-soft);color:var(--brand-ink)}
+/* tags */
+.tag{display:inline-flex;align-items:center;gap:6px;background:var(--tag-bg);color:var(--tag-ink);font-size:.75rem;font-weight:800;border-radius:999px;padding:2px 10px;line-height:1.6;text-decoration:none}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--brand))}
+a.tag:hover{background:var(--brand-soft);color:var(--brand-ink)}
+.pr{display:inline-block;font-size:.72rem;font-weight:800;background:var(--pr-bg);color:var(--pr-ink);border-radius:6px;padding:1px 8px;line-height:1.6;letter-spacing:.04em;vertical-align:middle}
+/* buttons */
+.btn{display:inline-block;background:var(--btn-bg);color:var(--btn-ink);font-weight:800;text-decoration:none;padding:12px 22px;border-radius:12px;line-height:1.5;text-align:center}
+.btn:hover{background:var(--btn-bg-h);color:var(--btn-ink)}
+.btn.ghost{background:var(--surface);color:var(--brand-ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--brand-soft)}
+/* hero */
+.hero{background:var(--hero-bg);border-bottom:1px solid var(--line);padding:28px 0 30px}
+.hero .grid2{display:grid;gap:22px}
+.hero .eyebrow{display:inline-block;font-size:.78rem;font-weight:800;color:var(--brand-ink);background:var(--brand-soft);border-radius:999px;padding:3px 12px;margin:0 0 12px}
+.hero h1{font-size:1.55rem;line-height:1.5;margin:0 0 12px;font-weight:900;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{color:var(--sub);margin:0 0 18px;font-size:.95rem}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hero .stats{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;padding:0;list-style:none}
+.hero .stats li{font-size:.8rem;font-weight:700;color:var(--sub);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.pickup{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.pickup h2{font-size:.95rem;margin:0 0 6px;font-weight:900}
+.pickup ol{list-style:none;margin:0;padding:0;counter-reset:rk}
+.pickup li{counter-increment:rk;display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.pickup li:first-child{border-top:none}
+.pickup li::before{content:counter(rk);flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--btn-bg);color:var(--btn-ink);font-weight:900;font-size:.82rem;margin-top:2px}
+.pickup a{color:var(--ink);font-weight:700;font-size:.92rem;line-height:1.6;text-decoration:none}
+.pickup a:hover{color:var(--brand)}
+/* sections */
+.section{padding:30px 0 4px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+.sec-title{font-size:1.25rem;font-weight:900;margin:0;line-height:1.5;display:flex;align-items:center;gap:10px}
+.sec-title::before{content:"";width:6px;height:1.2em;border-radius:3px;background:var(--c,var(--brand))}
+.sec-sub{color:var(--sub);margin:0;font-size:.88rem}
+.catnav{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0;padding:0;list-style:none}
+.catnav a{display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:800;font-size:.86rem;line-height:1.45}
+.catnav a span{color:var(--sub);font-weight:700;font-size:.78rem}
+.catnav a:hover{border-color:var(--brand)}
+/* article cards */
+.cards{display:grid;gap:12px}
+.acard{position:relative;display:grid;grid-template-columns:92px 1fr;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow)}
+.acard .thumb{border-radius:10px;min-height:92px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;color:#fff;font-weight:900;font-size:.82rem;line-height:1.35}
+.acard .bd{display:flex;flex-direction:column;gap:6px;min-width:0}
+.acard h3{font-size:.98rem;line-height:1.55;margin:0;font-weight:800}
+.acard h3 a{color:var(--ink);text-decoration:none}
+.acard h3 a::after{content:"";position:absolute;inset:0;border-radius:14px}
+.acard:hover h3 a{color:var(--brand)}
+.acard p{display:none;color:var(--sub);font-size:.86rem;margin:0;line-height:1.7}
+.acard .tag{align-self:flex-start;position:relative;z-index:1}
+/* recommended services */
+.svc{display:grid;gap:12px}
+.svc .card{margin:0}
+/* trust */
+.trust{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.trust li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.trust b{display:block;font-size:.98rem;margin-bottom:4px}
+.trust span{color:var(--sub);font-size:.9rem;line-height:1.75}
+.disclose{color:var(--sub);font-size:.82rem;margin:18px 0 0}
+/* generic card (affiliate / invite code) */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 18px;margin:24px 0;box-shadow:var(--shadow)}
+.card p{margin:8px 0}
+.card.aff{border-top:4px solid var(--accent)}
+.aff-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.aff-kind{font-size:.78rem;font-weight:700;color:var(--sub)}
+.aff-name{font-size:1.1rem;font-weight:900;line-height:1.5}
+.card .btn{width:100%}
+/* footer */
+footer{background:var(--foot-bg);color:var(--foot-ink);padding:34px 0 24px;margin-top:44px;font-size:.88rem}
+footer a{color:var(--foot-ink)}
+footer a:hover{color:var(--foot-head)}
+footer .fgrid{display:grid;gap:24px}
+footer b{color:var(--foot-head);font-size:.95rem}
+footer ul{list-style:none;margin:8px 0 0;padding:0;line-height:2.1}
+footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:16px;font-size:.78rem}
+/* article */
+.crumb{font-size:.78rem;color:var(--sub);margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px;line-height:1.6}
+.crumb li:not(:last-child)::after{content:"›";margin-left:6px;color:var(--sub)}
+.crumb a{color:var(--sub)}
+.crumb li:last-child{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.article-wrap{max-width:780px;margin:0 auto;padding:0 16px}
+.a-head{padding:16px 0 6px}
+.a-head h1{font-size:1.4rem;line-height:1.55;margin:10px 0 12px;font-weight:900}
+.a-head .lead{color:var(--sub);font-size:.93rem;margin:0}
+.a-meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 0;font-size:.8rem;color:var(--sub)}
+.a-meta span::before{content:"● ";color:var(--brand);font-size:.6rem;vertical-align:middle}
+.pr-note{font-size:.78rem;color:var(--sub);background:var(--surface-2);border-radius:8px;padding:6px 12px;margin:14px 0 0}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:22px 0;padding:0}
+.toc summary{cursor:pointer;font-weight:900;padding:12px 18px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"閉じる";font-size:.76rem;font-weight:700;color:var(--brand)}
+.toc:not([open]) summary::after{content:"開く"}
+.toc ol{margin:0;padding:0 18px 14px 40px;font-size:.9rem;line-height:1.7}
+.toc li{padding:4px 0}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--brand);text-decoration:underline}
+main.article{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 18px 22px;margin:0 0 24px}
+main.article h2{font-size:1.22rem;font-weight:900;line-height:1.55;margin:40px -18px 16px;padding:12px 18px 12px 20px;background:var(--brand-soft);color:var(--ink);border-left:5px solid var(--brand)}
+main.article > h2:first-of-type{margin-top:22px}
+main.article h3{font-size:1.06rem;margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+main.article p{margin:14px 0}
+main.article strong{background:linear-gradient(transparent 62%,var(--pr-bg) 62%);color:inherit}
+main.article .card strong,main.article .qa strong{background:none}
+main.article ul{padding-left:1.3em}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0;border:1px solid var(--line);border-radius:12px}
+main.article table{border-collapse:collapse;width:100%;font-size:.88rem;background:var(--surface)}
+main.article table.wide{min-width:620px}
+main.article th,main.article td{padding:10px 12px;text-align:left;vertical-align:top;line-height:1.7;border-bottom:1px solid var(--line)}
+main.article tr:last-child td{border-bottom:none}
+main.article tr:first-child th{background:var(--th-bg);color:var(--ink);font-weight:800;white-space:nowrap}
+main.article tr:nth-child(even) td{background:var(--zebra)}
+main.article td:first-child{font-weight:700;min-width:5.5em}
+main.article .price{font-size:1.35rem;font-weight:900;color:var(--ink)}
+main.article .note{font-size:.8rem;color:var(--sub);line-height:1.7}
+.qa{border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow:hidden}
+.qa .q,.qa .a{display:grid;grid-template-columns:28px 1fr;gap:10px;margin:0;padding:12px 14px}
+.qa .q{font-weight:800;background:var(--surface-2)}
+.qa .a{color:var(--ink)}
+.qa .q > span:first-child,.qa .a > span:first-child{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:900;font-size:.85rem;color:var(--badge-ink);background:var(--q-bg)}
+.qa .a > span:first-child{background:var(--a-bg)}
+.qa .t{display:block;width:auto;height:auto;border-radius:0;background:none;color:inherit;font-weight:inherit;font-size:inherit;min-width:0}
+.policy{background:var(--surface-2);border-radius:12px;padding:14px 16px;font-size:.84rem;color:var(--sub);margin:22px 0 0}
+.policy b{color:var(--ink)}
+.related{margin:8px 0 0}
+.related h2{font-size:1.15rem;font-weight:900;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.related h2::before{content:"";width:6px;height:1.2em;border-radius:3px;background:var(--brand)}
+@media(min-width:640px){
+.catnav{grid-template-columns:repeat(3,1fr)}
+.cards{grid-template-columns:repeat(2,1fr);gap:16px}
+.acard{grid-template-columns:1fr;padding:0;overflow:hidden}
+.acard .thumb{border-radius:0;min-height:110px;font-size:1.15rem;letter-spacing:.03em}
+.acard .bd{padding:4px 16px 16px}
+.acard p{display:block}
+.svc{grid-template-columns:repeat(2,1fr)}
+.trust{grid-template-columns:repeat(3,1fr)}
+footer .fgrid{grid-template-columns:2fr 1fr 1fr}
+.card .btn{width:auto}
+}
+@media(min-width:900px){
+body{font-size:16.5px}
+.hero{padding:44px 0 46px}
+.hero .grid2{grid-template-columns:1.5fr 1fr;align-items:center;gap:36px}
+.hero h1{font-size:2.05rem}
+.cards{grid-template-columns:repeat(3,1fr)}
+.gnav{margin:0 0 0 auto;padding:0;overflow:visible}
+.site-header .bar{height:62px}
+.a-head h1{font-size:1.75rem}
+main.article{padding:10px 36px 30px}
+main.article h2{margin-left:-36px;margin-right:-36px;padding-left:36px}
+}
+@media(max-width:899px){.site-header .bar{flex-wrap:wrap;height:auto;padding-top:10px}.gnav{width:calc(100% + 32px)}}
+</style></head>
+<body><header class="site-header"><div class="container bar"><a class="logo" href="/"><span class="mark">AI</span><span>つかい方<span class="nm">ナビ</span></span></a><nav class="gnav" aria-label="カテゴリ"><a href="/#cat-chatgpt">ChatGPT</a><a href="/#cat-gijiroku">議事録AI</a><a href="/#cat-gazou">画像生成AI</a><a href="/#cat-muryou">無料AI</a><a href="/#cat-hikaku">3大AI比較</a><a href="/#cat-agent">AIエージェント</a><a href="/#cat-slide">AIスライド</a><a href="/#cat-writing">AIライティング</a><a href="/#cat-search">AI検索</a><a href="/#cat-music">AI音楽</a><a href="/#cat-video">AI動画</a><a href="/#recommend">おすすめ</a></nav></div></header>
+<div class="article-wrap">
+<ol class="crumb"><li><a href="/">トップ</a></li><li><a href="/#cat-hikaku">定番AI比較</a></li><li>Claude 3D Buildsとは？使い方と料金｜Pro月20ドルから使える3Dモデル作成ベータ【2026年版】</li></ol>
+<div class="a-head">
+<a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a>
+<h1>Claude 3D Buildsとは？使い方と料金｜Pro月20ドルから使える3Dモデル作成ベータ【2026年版】</h1>
+<p class="lead">Anthropicが2026年12月21日にベータ公開したClaude 3D Buildsを解説。対象はPro月20ドル／Max月100ドルから／Ultra月200ドル。文章・写真・スケッチから3Dモデルを作り、物理シミュレーションで試して3Dプリント用に書き出す流れと始め方を公式情報でまとめます。</p>
+<div class="a-meta"><span>2026-12-24 公開</span><span>公式情報で確認済み</span></div>
+
+</div>
+<details class="toc" open><summary>目次</summary><ol><li><a href="#s1">結論：Claude 3D Buildsの要点</a></li><li><a href="#s2">料金：どのプランで使える？</a></li><li><a href="#s3">3ステップ：Design it／Try it／Build it</a></li><li><a href="#s4">公式の作例とプロンプト例</a></li><li><a href="#s5">始め方：最初のデザインを作るまで</a></li><li><a href="#s6">編集ツール：できあがったデザインを直す</a></li><li><a href="#s7">書き出し・読み込み・共有</a></li><li><a href="#s8">注意点：ストレス テストは見積もり</a></li><li><a href="#s9">よくある質問</a></li></ol></details>
+<main class="article">
+
+<p>Anthropicは2026年12月21日、Claudeで物理的な物を設計できる新しいタイプのアーティファクト<strong>「Claude 3D Builds」</strong>を<strong>ベータ</strong>として公開しました。結論から言うと、<strong>作りたい物を文章で説明するだけでClaudeが3Dモデルを作り</strong>、<strong>物理シミュレーションで試してから、3Dプリント用などのファイルに書き出せます</strong>。CADの経験は不要と公式が案内しています。対象は<strong>Pro（月20ドル）／Max（月100ドルから）／Ultra（月200ドル）</strong>で、無料プラン（Free）は対象外です。この記事では、Anthropic公式発表と公式ヘルプで確認できた内容だけをまとめます。</p>
+<h2 id="s1">結論：Claude 3D Buildsの要点</h2>
+<div class="table-wrap"><table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>公開日</td><td>2026年12月21日</td></tr>
+<tr><td>提供状態</td><td>ベータ</td></tr>
+<tr><td>対象プラン</td><td>Pro／Max／Ultra（無料プランは対象外）</td></tr>
+<tr><td>料金</td><td>単体料金は公式に明示されていません。<strong>プランの利用枠を消費</strong>します（Pro月20ドルから）</td></tr>
+<tr><td>できること</td><td>文章・写真・スケッチ・CADファイルから3Dモデルを作成→物理シミュレーションで試す→部品・作り方・組み立て方を確認してファイルを書き出し</td></tr>
+</table></div>
+<p class="note">※背景には、Claude Opus 5.6とSonnet 5.6の視覚推論・空間認識の向上があると公式が説明しています。新モデルについては<a href="/articles/claude-opus-sonnet-5-6.html">Claude Opus 5.6とSonnet 5.6の解説</a>をご覧ください。</p>
+<h2 id="s2">料金：どのプランで使える？</h2>
+<div class="table-wrap"><table>
+<tr><th>プラン</th><th>料金</th><th>3D Builds</th></tr>
+<tr><td>Free</td><td>0ドル</td><td>対象外</td></tr>
+<tr><td>Pro</td><td>月20ドル（年払い換算 月17ドル）</td><td>利用可（ベータ）</td></tr>
+<tr><td>Max</td><td>月100ドルから</td><td>利用可（ベータ）</td></tr>
+<tr><td>Ultra</td><td>月200ドル</td><td>利用可（ベータ）</td></tr>
+</table></div>
+<p class="note">※3D Builds単体の追加料金は、公式発表・公式ヘルプに明示されていません。デザインはプランの利用枠を消費し、<strong>1つのデザインは通常のチャットより多く利用枠を消費</strong>します（具体的な消費量は公式未公表）。日本円での価格は公式に公表されていないため、米ドル表記のみにしています。公式発表に記載されている対象はPro／Max／Ultraのみです。プランごとの違いは<a href="/articles/claude-ryoukin.html">Claudeの料金プラン解説</a>で詳しく紹介しています。</p>
+<h2 id="s3">3ステップ：Design it／Try it／Build it</h2>
+<h3>1. Design it（設計する）</h3>
+<p>作りたい物を文章で説明するか、<strong>写真・スケッチ・CADファイル</strong>を共有します。重要な寸法と、どうやって作るつもりか（3Dプリント・木工など）を伝えるのがコツです。できあがったデザインは、チャットで変更を頼む、デザインに直接コメントする、サイズや仕様を調整する、といった方法で直せます。<strong>以前のバージョンに戻す</strong>こともできます。</p>
+<h3>2. Try it（試す）</h3>
+<p>作る前に、<strong>現実的な物理シミュレーション</strong>で動きを試せます。公式の例では、うさぎ型のハンガーにコートを引っ掛けて引っ張ったり、車輪付きのおもちゃを押して動きを見たりしています。<strong>ストレス テスト（応力テスト）</strong>で、部品が曲がったり壊れたりしそうな箇所を早めに見積もることもできます。</p>
+<h3>3. Build it（作る）</h3>
+<p>必要な部品、各部品の作り方、組み立て方が示されます。ファイルをダウンロードして<strong>3Dプリント用のソフトで開く</strong>か、別のCADプログラムで作業を続けられます。3Dプリントしない場合も、印刷用テンプレートなど別の作り方を手伝ってくれます。</p>
+<h2 id="s4">公式の作例とプロンプト例</h2>
+<div class="table-wrap"><table>
+<tr><th>公式の作例</th><th>使ったモデル</th><th>内容</th></tr>
+<tr><td>壁掛けLEDディスプレイケース</td><td>Opus 5.6</td><td>壁に掛けるLEDディスプレイ用のケース</td></tr>
+<tr><td>羽根付きユニコーンのおもちゃ</td><td>Fable 5.2</td><td>押すとギアで脚が動き、羽がはばたく</td></tr>
+</table></div>
+<p>公式が紹介しているプロンプト例は次の2つです（日本語訳）。</p>
+<p>・「窓の下に収まる、幅48インチ・高さ28インチ・棚2段の低い本棚を設計して。のこぎりとドリル、ホームセンターの木材で作るので、買い物リストと組み立て手順も付けて」<br>
+・「押すと歩いて羽がはばたく、羽根付きユニコーンを作って。ギアは見えるようにして、モーターなしで家庭用3Dプリンターで印刷できるようにして」</p>
+<p class="note">※寸法・作り方（道具や3Dプリンター）・用途を具体的に書くのがポイントです。</p>
+<h2 id="s5">始め方：最初のデザインを作るまで</h2>
+<p>1. <strong>ProかMaxかUltraプランに加入する</strong>：無料プランでは使えません<br>
+2. <strong>前提設定をオンにする</strong>：<strong>Settings &gt; Capabilities</strong>で「Cloud code execution and file creation」（更新後の設定レイアウトでは「Create and edit files」）をオンにします。これがないとデザインを作れません<br>
+3. <strong>3D Buildsを開く</strong>：チャットでClaudeに3D Buildsを使うよう頼んで作りたい物を説明すると、会話内に新しいアーティファクトが開きます。Web／Claude Desktopでは、サイドバーの<strong>Your library</strong>または<strong>Artifacts</strong>にカーソルを合わせて「+」をクリックし、<strong>3D Builds</strong>を選ぶ方法もあります（Moreの下にある場合あり）。アーティファクトメニューから新しい3D Buildを始めることもできます<br>
+4. <strong>作りたい物を伝える</strong>：用途、収めたいサイズ、作り方を伝えます。写真やスケッチも添付できます。Claudeがプリンターや道具について質問してくる場合があります<br>
+5. <strong>完成を待つ</strong>：最初のデザインは通常数分かかり、複雑なものはさらに時間がかかります</p>
+<h2 id="s6">編集ツール：できあがったデザインを直す</h2>
+<div class="table-wrap"><table>
+<tr><th>ツール</th><th>できること</th></tr>
+<tr><td>Change</td><td>クリックしたり丸で囲んだりして、変更したい箇所を示す</td></tr>
+<tr><td>Parts</td><td>部品を選んで、正確なサイズを数値で入力する</td></tr>
+<tr><td>Edit by hand</td><td>自分で形を描く</td></tr>
+<tr><td>Measure</td><td>距離を測る</td></tr>
+<tr><td>Section／Explode</td><td>内部を見る（断面）／分解して見る</td></tr>
+<tr><td>バージョン番号</td><td>以前のバージョンを選び、「Restore this version」で復元する</td></tr>
+</table></div>
+<p class="note">※Build itビューには、必要な部品と作成ファイルが含まれる場合があります。組み立て手順が表示されない場合はチャットで頼みます。手で編集すると手順が古くなる場合があり、そのときは<strong>Update</strong>をクリックするとClaudeが更新します。</p>
+<h2 id="s7">書き出し・読み込み・共有</h2>
+<div class="table-wrap"><table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>書き出し</td><td><strong>Share &gt; Export</strong>から形式を選ぶ</td></tr>
+<tr><td>STEPで書き出すときの注意</td><td>デザインの形状は含まれるが、編集履歴（フィーチャー履歴）は含まれない。スキャンや彫刻のようなメッシュはSTEPで書き出せない</td></tr>
+<tr><td>読み込み（ドラッグ）</td><td>開いているデザインに<strong>STEP／STL／3MF／OBJ</strong>ファイルをドラッグして、既存デザインを編集できる</td></tr>
+<tr><td>読み込み（チャット添付）</td><td>STEP／STL／3MF／OBJ、または<strong>DXF／SVG</strong>ファイルを添付して「Open this in a 3D Builds artifact」と頼む</td></tr>
+<tr><td>ファイルサイズ</td><td>STEPファイルは最大400MB（大きいファイルは処理が遅くなる）</td></tr>
+<tr><td>その他のCAD形式</td><td>開けないため、CADプログラムからSTEPで書き出してから使う</td></tr>
+<tr><td>共有</td><td>Shareからほかのアーティファクトと同じ方法で共有できる。閲覧のみ／公開リンクの相手は直接書き出せないが、3D Buildsを使える場合は複製して自分のコピーを変更・書き出しできる場合がある</td></tr>
+</table></div>
+<h2 id="s8">注意点：ストレス テストは見積もり</h2>
+<p>・<strong>ストレス テストは見積もり</strong>です。重さを支える物や安全に関わる物は、<strong>実物でもテストする</strong>よう公式が注意しています<br>
+・<strong>武器と著作権のあるキャラクターは作れません</strong>。利用ポリシーで禁止されており、Claudeはそれらの依頼を断るよう設計されています<br>
+・<strong>利用枠の消費が大きい</strong>：1つのデザインは通常のチャットより多く利用枠を消費します<br>
+・<strong>ベータ版</strong>です。仕様が変わる場合があるため、公式ヘルプで最新情報を確認してください</p>
+<p>無料で使えるほかのAIを探している人は<a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a>もどうぞ。</p>
+<p>公式情報は<a href="https://claude.com/resources/articles/claude-3d-builds" target="_blank" rel="noopener">Anthropic公式発表「Claude 3D Builds」</a>と<a href="https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds" target="_blank" rel="noopener">公式ヘルプ「Get started with Claude 3D Builds」</a>で確認できます。</p>
+<h2 id="s9">よくある質問</h2>
+<div class="qa"><p class="q"><span>Q</span><span class="t">Claude 3D Buildsは無料で使えますか？</span></p><p class="a"><span>A</span><span class="t">いいえ。ベータの対象はPro／Max／Ultraプランで、無料プラン（Free）は対象外です。公式発表に記載されている対象プランはPro／Max／Ultraのみです。</span></p></div>
+<div class="qa"><p class="q"><span>Q</span><span class="t">料金はいくらですか？</span></p><p class="a"><span>A</span><span class="t">3D Builds単体の料金は公式に明示されていません。Pro（月20ドル、年払い換算 月17ドル）・Max（月100ドルから）・Ultra（月200ドル）のプランの利用枠を消費して使う機能で、1つのデザインは通常のチャットより多く利用枠を消費します。日本円価格は公式未公表です。</span></p></div>
+<div class="qa"><p class="q"><span>Q</span><span class="t">3Dプリンターがなくても使えますか？</span></p><p class="a"><span>A</span><span class="t">はい。3Dプリントしない場合も、印刷用テンプレートなど別の作り方を手伝ってくれます。公式のプロンプト例にも、のこぎりとドリル、ホームセンターの木材で作る本棚の設計があります。ファイルを書き出して別のCADプログラムで作業を続けることもできます。</span></p></div>
+
+<p class="note">※料金・仕様は各公式サイトで確認した情報（2026-12-24時点）です。最新情報は公式サイトをご確認ください。</p>
+<div class="policy"><b>AIつかい方ナビの編集方針</b><br>料金・仕様は各ツールの公式サイトで確認できたものだけを掲載し、確認できない金額は書きません。</div>
+</main>
+<section class="related"><h2>あわせて読みたい</h2><div class="cards">
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較【2026年版】｜料金は月20ドル前後、違いとおすすめはどれ？</a></h3><p>ChatGPT、Claude、Geminiの料金と違いを公式情報で比較。ChatGPT PlusとClaude Proはどちらも月20ドル、Geminiの有料版はGoogle AI Pro。無料プランの有無、向いている用途、初心者の選び方を表で分かりやすく解説します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/claude-ryoukin.html">Claudeの料金プラン｜無料・Pro月20ドル・Max月100ドル・Ultra月200ドルの違い</a></h3><p>Claudeの料金プランを公式情報で解説。無料プラン、Pro月20ドル（年払い月17ドル相当）、Max月100ドル、Ultra月200ドルの違いを利用量・使える機能の表で比較。日本円価格の注意点と初心者向けの選び方も分かります。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/gemini-ai-pro-ryoukin.html">Geminiの有料プラン『Google AI Pro』とは？料金月19.99ドル・無料版との違い</a></h3><p>Geminiの有料プラン『Google AI Pro』の料金と無料版との違いをGoogle公式情報で解説。月19.99ドル（年払い199.99ドル）でGemini 4 Neon、利用量は無料版の4倍、ストレージ5TB、YouTube Premium Lite付き。AI Plus・AI Ultraとの違いも表で比較します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/copilot-microsoft365-premium.html">Copilot Proは終了｜後継Microsoft 365 Premiumの料金月19.99ドルと無料Copilotの違い</a></h3><p>Copilot Proは新規購入できなくなり、既存契約も2026年8月1日でサポート終了。後継として案内されるMicrosoft 365 Premium（月19.99ドル・年199.99ドル）の内容を、Personal月9.99ドル・Family月12.99ドル、無料のCopilotとの違いと合わせてMicrosoft公式情報で比較します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/claude-outlook.html">Claude for Outlookとは？使い方と料金｜有料プラン全般で正式版になりメール要約・返信下書きができる</a></h3><p>AnthropicのOutlook向けアドイン「Claude for Outlook」がパブリックベータを終了し正式版に。未読メールの仕分け、長いスレッドの要約、自分の文体での返信下書き（自動送信なし）ができます。対象はPro・Max・Team・Enterpriseの有料プランで無料プランは対象外。対応環境・始め方・料金を公式情報で解説します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/gemini-helium.html">Gemini Heliumとは？料金は入力100万トークン1.5ドル｜出力トークン40％減の高速モデル</a></h3><p>Googleの新しい高速・効率モデルGemini Heliumを解説。API料金は入力100万トークン1.5ドル・出力7.5ドル、コンテキストは100万トークン。前モデルGemini Hydrogenより出力トークンを40％超削減。使える場所、向いている人、比較表を公式情報でまとめます。</p></div></article>
+</div></section>
+</div>
+<footer><div class="container"><div class="fgrid">
+<div><b>AIつかい方ナビ</b><p style="margin:8px 0 0">AIツールの使い方・料金・比較を、公式サイトで確認した情報だけで初心者向けに解説するサイトです。</p><p style="margin:10px 0 0;font-size:.8rem">当サイトはアフィリエイト広告（もしもアフィリエイト・A8.net）およびGoogle AdSenseを利用しています。</p></div>
+<div><b>カテゴリ</b><ul><li><a href="/#cat-chatgpt">ChatGPT入門</a></li><li><a href="/#cat-gijiroku">議事録AI比較</a></li><li><a href="/#cat-gazou">画像生成AI比較</a></li><li><a href="/#cat-muryou">無料AIまとめ</a></li><li><a href="/#cat-hikaku">定番AI比較</a></li><li><a href="/#cat-agent">話題のAIエージェント</a></li><li><a href="/#cat-slide">AIスライド作成</a></li><li><a href="/#cat-writing">AIライティング</a></li><li><a href="/#cat-search">AI検索</a></li><li><a href="/#cat-music">AI音楽生成</a></li><li><a href="/#cat-video">AI動画生成</a></li></ul></div>
+<div><b>人気の記事</b><ul><li><a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方と料金プラン</a></li><li><a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a></li><li><a href="/articles/muse-shokai.html">Museとは？ChatGPTとの違い・始め方と招待コード</a></li></ul></div>
+</div><p class="copy">© 2026 AIつかい方ナビ</p></div></footer>
+</body></html>
