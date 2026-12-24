@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light dark"/>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#161d27" media="(prefers-color-scheme: dark)"/>
+<title>Claudeのプロジェクト同士がメッセージ可能に｜使い方と料金、Pro月20ドルからのベータ【2026年版】 | AIつかい方ナビ</title>
+<meta name="google-site-verification" content="7aX5PGTdnBzfcar3EX6zoYTTGO7PbUatJPL04Cs2_Oo" />
+<meta name="google-adsense-account" content="ca-pub-1647533670896139">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1647533670896139" crossorigin="anonymous"></script>
+<meta name="description" content="Anthropicが2026年12月22日にベータ公開したClaude Projectsのプロジェクト間メッセージを解説。Pro月20ドル／Max月100ドルから／Ultra月200ドルが対象。決定の伝達・質問・作業の引き渡し、初回の3つの許可（Allow once／Always allow／Deny）、止め方まで公式情報でまとめます。"/>
+<link rel="canonical" href="https://ai-navi-navy.vercel.app/articles/claude-projects-message.html"/>
+<meta property="og:type" content="article"/><meta property="og:site_name" content="AIつかい方ナビ"/>
+<meta property="og:title" content="Claudeのプロジェクト同士がメッセージ可能に｜使い方と料金、Pro月20ドルからのベータ【2026年版】"/><meta property="og:description" content="Anthropicが2026年12月22日にベータ公開したClaude Projectsのプロジェクト間メッセージを解説。Pro月20ドル／Max月100ドルから／Ultra月200ドルが対象。決定の伝達・質問・作業の引き渡し、初回の3つの許可（Allow once／Always allow／Deny）、止め方まで公式情報でまとめます。"/>
+<meta property="og:url" content="https://ai-navi-navy.vercel.app/articles/claude-projects-message.html"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Claudeのプロジェクト同士がメッセージ可能に｜使い方と料金、Pro月20ドルからのベータ【2026年版】", "description": "Anthropicが2026年12月22日にベータ公開したClaude Projectsのプロジェクト間メッセージを解説。Pro月20ドル／Max月100ドルから／Ultra月200ドルが対象。決定の伝達・質問・作業の引き渡し、初回の3つの許可（Allow once／Always allow／Deny）、止め方まで公式情報でまとめます。", "mainEntityOfPage": "https://ai-navi-navy.vercel.app/articles/claude-projects-message.html", "author": {"@type": "Organization", "name": "AIつかい方ナビ"}, "publisher": {"@type": "Organization", "name": "AIつかい方ナビ"}, "datePublished": "2026-12-25", "dateModified": "2026-12-25"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://ai-navi-navy.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "定番AI比較", "item": "https://ai-navi-navy.vercel.app/#cat-hikaku"}, {"@type": "ListItem", "position": 3, "name": "Claudeのプロジェクト同士がメッセージ可能に｜使い方と料金、Pro月20ドルからのベータ【2026年版】", "item": "https://ai-navi-navy.vercel.app/articles/claude-projects-message.html"}]}</script>
+<style>
+:root{
+--bg:#f6f7f9;--surface:#fff;--surface-2:#f0f4fa;--ink:#1b2430;--sub:#4a5565;--line:#e1e6ed;
+--brand:#1d5fd6;--brand-ink:#163f8f;--brand-soft:#e8f0fd;--accent:#e8590c;
+--btn-bg:#1d5fd6;--btn-ink:#fff;--btn-bg-h:#174bb0;
+--pr-bg:#fff1dc;--pr-ink:#8a4500;--tag-bg:#eef2f8;--tag-ink:#26364d;
+--th-bg:#eef3fb;--zebra:#fafbfd;--q-bg:#1d5fd6;--a-bg:#e8590c;--badge-ink:#fff;
+--hero-bg:linear-gradient(160deg,#eaf1ff 0%,#f6f7f9 60%,#fdf3ea 100%);
+--foot-bg:#111a27;--foot-ink:#c3ccd8;--foot-head:#fff;
+--shadow:0 1px 2px rgba(16,24,40,.05),0 4px 14px rgba(16,24,40,.06);
+}
+@media(prefers-color-scheme:dark){:root{
+--bg:#0e131a;--surface:#161d27;--surface-2:#1b2533;--ink:#e8edf3;--sub:#b6c1ce;--line:#2a3442;
+--brand:#8db8ff;--brand-ink:#d3e3ff;--brand-soft:#1c2a42;--accent:#ffa45c;
+--btn-bg:#8db8ff;--btn-ink:#0b1320;--btn-bg-h:#a9caff;
+--pr-bg:#3b2a12;--pr-ink:#ffd59a;--tag-bg:#223044;--tag-ink:#e3ebf6;
+--th-bg:#1f2b3c;--zebra:#19212c;--q-bg:#8db8ff;--a-bg:#ffa45c;--badge-ink:#0b1320;
+--hero-bg:linear-gradient(160deg,#142036 0%,#0e131a 60%,#21180f 100%);
+--foot-bg:#0a0e14;--foot-ink:#b6c1ce;--foot-head:#fff;
+--shadow:none;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.85;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+a{color:var(--brand)}
+a:hover{text-decoration:none}
+img{max-width:100%}
+.container{max-width:1080px;margin:0 auto;padding:0 16px}
+/* header */
+.site-header{position:sticky;top:0;z-index:30;background:var(--surface);border-bottom:1px solid var(--line)}
+.site-header .bar{display:flex;align-items:center;gap:12px;height:56px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:1.08rem;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.logo .mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--btn-bg);color:var(--btn-ink);font-size:.8rem;font-weight:900}
+.logo .nm{color:var(--brand)}
+.gnav{display:flex;gap:6px;overflow-x:auto;padding:0 16px 10px;margin:0 -16px;scrollbar-width:none}
+.gnav::-webkit-scrollbar{display:none}
+.gnav a{flex:none;color:var(--tag-ink);background:var(--tag-bg);text-decoration:none;font-size:.82rem;font-weight:700;padding:5px 12px;border-radius:999px;line-height:1.5}
+.gnav a:hover{background:var(--brand-soft);color:var(--brand-ink)}
+/* tags */
+.tag{display:inline-flex;align-items:center;gap:6px;background:var(--tag-bg);color:var(--tag-ink);font-size:.75rem;font-weight:800;border-radius:999px;padding:2px 10px;line-height:1.6;text-decoration:none}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--brand))}
+a.tag:hover{background:var(--brand-soft);color:var(--brand-ink)}
+.pr{display:inline-block;font-size:.72rem;font-weight:800;background:var(--pr-bg);color:var(--pr-ink);border-radius:6px;padding:1px 8px;line-height:1.6;letter-spacing:.04em;vertical-align:middle}
+/* buttons */
+.btn{display:inline-block;background:var(--btn-bg);color:var(--btn-ink);font-weight:800;text-decoration:none;padding:12px 22px;border-radius:12px;line-height:1.5;text-align:center}
+.btn:hover{background:var(--btn-bg-h);color:var(--btn-ink)}
+.btn.ghost{background:var(--surface);color:var(--brand-ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--brand-soft)}
+/* hero */
+.hero{background:var(--hero-bg);border-bottom:1px solid var(--line);padding:28px 0 30px}
+.hero .grid2{display:grid;gap:22px}
+.hero .eyebrow{display:inline-block;font-size:.78rem;font-weight:800;color:var(--brand-ink);background:var(--brand-soft);border-radius:999px;padding:3px 12px;margin:0 0 12px}
+.hero h1{font-size:1.55rem;line-height:1.5;margin:0 0 12px;font-weight:900;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{color:var(--sub);margin:0 0 18px;font-size:.95rem}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hero .stats{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0;padding:0;list-style:none}
+.hero .stats li{font-size:.8rem;font-weight:700;color:var(--sub);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.pickup{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.pickup h2{font-size:.95rem;margin:0 0 6px;font-weight:900}
+.pickup ol{list-style:none;margin:0;padding:0;counter-reset:rk}
+.pickup li{counter-increment:rk;display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.pickup li:first-child{border-top:none}
+.pickup li::before{content:counter(rk);flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--btn-bg);color:var(--btn-ink);font-weight:900;font-size:.82rem;margin-top:2px}
+.pickup a{color:var(--ink);font-weight:700;font-size:.92rem;line-height:1.6;text-decoration:none}
+.pickup a:hover{color:var(--brand)}
+/* sections */
+.section{padding:30px 0 4px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+.sec-title{font-size:1.25rem;font-weight:900;margin:0;line-height:1.5;display:flex;align-items:center;gap:10px}
+.sec-title::before{content:"";width:6px;height:1.2em;border-radius:3px;background:var(--c,var(--brand))}
+.sec-sub{color:var(--sub);margin:0;font-size:.88rem}
+.catnav{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0;padding:0;list-style:none}
+.catnav a{display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:800;font-size:.86rem;line-height:1.45}
+.catnav a span{color:var(--sub);font-weight:700;font-size:.78rem}
+.catnav a:hover{border-color:var(--brand)}
+/* article cards */
+.cards{display:grid;gap:12px}
+.acard{position:relative;display:grid;grid-template-columns:92px 1fr;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow)}
+.acard .thumb{border-radius:10px;min-height:92px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;color:#fff;font-weight:900;font-size:.82rem;line-height:1.35}
+.acard .bd{display:flex;flex-direction:column;gap:6px;min-width:0}
+.acard h3{font-size:.98rem;line-height:1.55;margin:0;font-weight:800}
+.acard h3 a{color:var(--ink);text-decoration:none}
+.acard h3 a::after{content:"";position:absolute;inset:0;border-radius:14px}
+.acard:hover h3 a{color:var(--brand)}
+.acard p{display:none;color:var(--sub);font-size:.86rem;margin:0;line-height:1.7}
+.acard .tag{align-self:flex-start;position:relative;z-index:1}
+/* recommended services */
+.svc{display:grid;gap:12px}
+.svc .card{margin:0}
+/* trust */
+.trust{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.trust li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.trust b{display:block;font-size:.98rem;margin-bottom:4px}
+.trust span{color:var(--sub);font-size:.9rem;line-height:1.75}
+.disclose{color:var(--sub);font-size:.82rem;margin:18px 0 0}
+/* generic card (affiliate / invite code) */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 18px;margin:24px 0;box-shadow:var(--shadow)}
+.card p{margin:8px 0}
+.card.aff{border-top:4px solid var(--accent)}
+.aff-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.aff-kind{font-size:.78rem;font-weight:700;color:var(--sub)}
+.aff-name{font-size:1.1rem;font-weight:900;line-height:1.5}
+.card .btn{width:100%}
+/* footer */
+footer{background:var(--foot-bg);color:var(--foot-ink);padding:34px 0 24px;margin-top:44px;font-size:.88rem}
+footer a{color:var(--foot-ink)}
+footer a:hover{color:var(--foot-head)}
+footer .fgrid{display:grid;gap:24px}
+footer b{color:var(--foot-head);font-size:.95rem}
+footer ul{list-style:none;margin:8px 0 0;padding:0;line-height:2.1}
+footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:16px;font-size:.78rem}
+/* article */
+.crumb{font-size:.78rem;color:var(--sub);margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px;line-height:1.6}
+.crumb li:not(:last-child)::after{content:"›";margin-left:6px;color:var(--sub)}
+.crumb a{color:var(--sub)}
+.crumb li:last-child{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.article-wrap{max-width:780px;margin:0 auto;padding:0 16px}
+.a-head{padding:16px 0 6px}
+.a-head h1{font-size:1.4rem;line-height:1.55;margin:10px 0 12px;font-weight:900}
+.a-head .lead{color:var(--sub);font-size:.93rem;margin:0}
+.a-meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 0;font-size:.8rem;color:var(--sub)}
+.a-meta span::before{content:"● ";color:var(--brand);font-size:.6rem;vertical-align:middle}
+.pr-note{font-size:.78rem;color:var(--sub);background:var(--surface-2);border-radius:8px;padding:6px 12px;margin:14px 0 0}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:22px 0;padding:0}
+.toc summary{cursor:pointer;font-weight:900;padding:12px 18px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"閉じる";font-size:.76rem;font-weight:700;color:var(--brand)}
+.toc:not([open]) summary::after{content:"開く"}
+.toc ol{margin:0;padding:0 18px 14px 40px;font-size:.9rem;line-height:1.7}
+.toc li{padding:4px 0}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--brand);text-decoration:underline}
+main.article{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 18px 22px;margin:0 0 24px}
+main.article h2{font-size:1.22rem;font-weight:900;line-height:1.55;margin:40px -18px 16px;padding:12px 18px 12px 20px;background:var(--brand-soft);color:var(--ink);border-left:5px solid var(--brand)}
+main.article > h2:first-of-type{margin-top:22px}
+main.article h3{font-size:1.06rem;margin:26px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+main.article p{margin:14px 0}
+main.article strong{background:linear-gradient(transparent 62%,var(--pr-bg) 62%);color:inherit}
+main.article .card strong,main.article .qa strong{background:none}
+main.article ul{padding-left:1.3em}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0;border:1px solid var(--line);border-radius:12px}
+main.article table{border-collapse:collapse;width:100%;font-size:.88rem;background:var(--surface)}
+main.article table.wide{min-width:620px}
+main.article th,main.article td{padding:10px 12px;text-align:left;vertical-align:top;line-height:1.7;border-bottom:1px solid var(--line)}
+main.article tr:last-child td{border-bottom:none}
+main.article tr:first-child th{background:var(--th-bg);color:var(--ink);font-weight:800;white-space:nowrap}
+main.article tr:nth-child(even) td{background:var(--zebra)}
+main.article td:first-child{font-weight:700;min-width:5.5em}
+main.article .price{font-size:1.35rem;font-weight:900;color:var(--ink)}
+main.article .note{font-size:.8rem;color:var(--sub);line-height:1.7}
+.qa{border:1px solid var(--line);border-radius:12px;margin:12px 0;overflow:hidden}
+.qa .q,.qa .a{display:grid;grid-template-columns:28px 1fr;gap:10px;margin:0;padding:12px 14px}
+.qa .q{font-weight:800;background:var(--surface-2)}
+.qa .a{color:var(--ink)}
+.qa .q > span:first-child,.qa .a > span:first-child{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:900;font-size:.85rem;color:var(--badge-ink);background:var(--q-bg)}
+.qa .a > span:first-child{background:var(--a-bg)}
+.qa .t{display:block;width:auto;height:auto;border-radius:0;background:none;color:inherit;font-weight:inherit;font-size:inherit;min-width:0}
+.policy{background:var(--surface-2);border-radius:12px;padding:14px 16px;font-size:.84rem;color:var(--sub);margin:22px 0 0}
+.policy b{color:var(--ink)}
+.related{margin:8px 0 0}
+.related h2{font-size:1.15rem;font-weight:900;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.related h2::before{content:"";width:6px;height:1.2em;border-radius:3px;background:var(--brand)}
+@media(min-width:640px){
+.catnav{grid-template-columns:repeat(3,1fr)}
+.cards{grid-template-columns:repeat(2,1fr);gap:16px}
+.acard{grid-template-columns:1fr;padding:0;overflow:hidden}
+.acard .thumb{border-radius:0;min-height:110px;font-size:1.15rem;letter-spacing:.03em}
+.acard .bd{padding:4px 16px 16px}
+.acard p{display:block}
+.svc{grid-template-columns:repeat(2,1fr)}
+.trust{grid-template-columns:repeat(3,1fr)}
+footer .fgrid{grid-template-columns:2fr 1fr 1fr}
+.card .btn{width:auto}
+}
+@media(min-width:900px){
+body{font-size:16.5px}
+.hero{padding:44px 0 46px}
+.hero .grid2{grid-template-columns:1.5fr 1fr;align-items:center;gap:36px}
+.hero h1{font-size:2.05rem}
+.cards{grid-template-columns:repeat(3,1fr)}
+.gnav{margin:0 0 0 auto;padding:0;overflow:visible}
+.site-header .bar{height:62px}
+.a-head h1{font-size:1.75rem}
+main.article{padding:10px 36px 30px}
+main.article h2{margin-left:-36px;margin-right:-36px;padding-left:36px}
+}
+@media(max-width:899px){.site-header .bar{flex-wrap:wrap;height:auto;padding-top:10px}.gnav{width:calc(100% + 32px)}}
+</style></head>
+<body><header class="site-header"><div class="container bar"><a class="logo" href="/"><span class="mark">AI</span><span>つかい方<span class="nm">ナビ</span></span></a><nav class="gnav" aria-label="カテゴリ"><a href="/#cat-chatgpt">ChatGPT</a><a href="/#cat-gijiroku">議事録AI</a><a href="/#cat-gazou">画像生成AI</a><a href="/#cat-muryou">無料AI</a><a href="/#cat-hikaku">3大AI比較</a><a href="/#cat-agent">AIエージェント</a><a href="/#cat-slide">AIスライド</a><a href="/#cat-writing">AIライティング</a><a href="/#cat-search">AI検索</a><a href="/#cat-music">AI音楽</a><a href="/#cat-video">AI動画</a><a href="/#recommend">おすすめ</a></nav></div></header>
+<div class="article-wrap">
+<ol class="crumb"><li><a href="/">トップ</a></li><li><a href="/#cat-hikaku">定番AI比較</a></li><li>Claudeのプロジェクト同士がメッセージ可能に｜使い方と料金、Pro月20ドルからのベータ【2026年版】</li></ol>
+<div class="a-head">
+<a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a>
+<h1>Claudeのプロジェクト同士がメッセージ可能に｜使い方と料金、Pro月20ドルからのベータ【2026年版】</h1>
+<p class="lead">Anthropicが2026年12月22日にベータ公開したClaude Projectsのプロジェクト間メッセージを解説。Pro月20ドル／Max月100ドルから／Ultra月200ドルが対象。決定の伝達・質問・作業の引き渡し、初回の3つの許可（Allow once／Always allow／Deny）、止め方まで公式情報でまとめます。</p>
+<div class="a-meta"><span>2026-12-25 公開</span><span>公式情報で確認済み</span></div>
+
+</div>
+<details class="toc" open><summary>目次</summary><ol><li><a href="#s1">結論：プロジェクト間メッセージの要点</a></li><li><a href="#s2">そもそも「新しいProjects」とは？</a></li><li><a href="#s3">料金：どのプランで使える？</a></li><li><a href="#s4">使い方：送る内容と宛先を伝えるだけ</a></li><li><a href="#s5">初回の確認：3つの選択肢を比較</a></li><li><a href="#s6">止め方：プロジェクト設定でオフにする</a></li><li><a href="#s7">向いている人・注意点</a></li><li><a href="#s8">よくある質問</a></li></ol></details>
+<main class="article">
+
+<p>Anthropicは2026年12月22日、Claudeの<strong>Projects（プロジェクト）同士がメッセージを送り合える機能</strong>を<strong>ベータ</strong>として公開しました。結論から言うと、<strong>あるプロジェクトのClaudeが、自分の別のプロジェクトのClaudeへメッセージを送れる</strong>ようになり、<strong>決定を伝える・質問する・作業を引き渡す</strong>の3つに使えます。返信は送信元の会話に表示されます。対象は<strong>Pro（月20ドル）／Max（月100ドルから）／Ultra（月200ドル）</strong>で、無料プラン（Free）は対象外です。この記事では、Anthropic公式Changelogと公式ドキュメントで確認できた内容だけをまとめます。</p>
+<h2 id="s1">結論：プロジェクト間メッセージの要点</h2>
+<div class="table-wrap"><table>
+<tr><th>項目</th><th>公式確認できた内容</th></tr>
+<tr><td>公開日</td><td>2026年12月22日</td></tr>
+<tr><td>提供状態</td><td>ベータ</td></tr>
+<tr><td>対象プラン</td><td>Pro／Max／Ultra（無料プランは対象外）</td></tr>
+<tr><td>できること</td><td>別のプロジェクトのClaudeへ<strong>決定を伝える・質問する・作業を引き渡す</strong>。返信は送信元の会話に表示</td></tr>
+<tr><td>単体料金</td><td>公式に明示されていません（プラン料金のみ。Pro月20ドルから）</td></tr>
+</table></div>
+<h2 id="s2">そもそも「新しいProjects」とは？</h2>
+<p>ここでいうProjectsは、以前からある<strong>クラシックプロジェクト</strong>（会話とファイルを整理するだけの機能）とは<strong>別物</strong>です。新しいProjectsでは、<strong>1つの継続する会話の中でClaudeがコーディネーター（まとめ役）</strong>になり、<strong>タスクごとにスレッドを並行して進めます</strong>。たとえるなら、プロジェクトごとに専任のまとめ役がいて、その下で複数の作業が同時に動いているイメージです。今回の機能は、この「まとめ役」同士がプロジェクトをまたいで連絡を取れるようにするものです。</p>
+<p>新しいProjectsは<strong>claude.ai/code</strong>、<strong>デスクトップアプリのCodeタブ</strong>、<strong>Claudeモバイルアプリ</strong>で使えます。Pro／Max／Ultraでは<strong>段階的に展開中</strong>で、Projectsの項目が見当たらない場合は<strong>ウェイトリストへの参加</strong>が公式に案内されています。</p>
+<h2 id="s3">料金：どのプランで使える？</h2>
+<div class="table-wrap"><table>
+<tr><th>プラン</th><th>料金</th><th>プロジェクト間メッセージ</th></tr>
+<tr><td>Free</td><td>0ドル</td><td>対象外</td></tr>
+<tr><td>Pro</td><td>月20ドル（年払い換算 月17ドル）</td><td>利用可（ベータ）</td></tr>
+<tr><td>Max</td><td>月100ドルから</td><td>利用可（ベータ）</td></tr>
+<tr><td>Ultra</td><td>月200ドル</td><td>利用可（ベータ）</td></tr>
+</table></div>
+<p class="note">※メッセージ機能単体の追加料金や、メッセージの回数上限は公式に明示されていません。日本円での価格は公式に公表されていないため、米ドル表記のみにしています。なお、Projects自体はPro／Max／Ultra／Team／Enterpriseでパブリックベータですが、<strong>メッセージ機能の対象として公式ドキュメントが挙げているのはPro／Max／Ultraのみ</strong>です。Team／Enterpriseで使えるかは公式に明示されていません。プランごとの違いは<a href="/articles/claude-ryoukin.html">Claudeの料金プラン解説</a>で詳しく紹介しています。</p>
+<h2 id="s4">使い方：送る内容と宛先を伝えるだけ</h2>
+<p>使い方はシンプルです。</p>
+<p>1. メッセージを送りたい側のプロジェクトの会話を開く<br>
+2. <strong>送る内容</strong>と<strong>宛先のプロジェクト名</strong>をClaudeに伝える<br>
+3. 初めて送る相手なら、確認画面で許可を選ぶ（次の章で解説）<br>
+4. 相手プロジェクトからの返信は、<strong>送信元の会話に表示</strong>される</p>
+<p>公式ドキュメントに載っている例（日本語訳）は次の3つです。</p>
+<div class="table-wrap"><table>
+<tr><th>用途</th><th>公式の例（日本語訳）</th></tr>
+<tr><td>決定を伝える</td><td>「Payments APIプロジェクトに、v2エンドポイントが公開されたと伝えて」</td></tr>
+<tr><td>質問する</td><td>「Docsサイトプロジェクトに、旧エンドポイントに言及しているページがどれか聞いて」</td></tr>
+<tr><td>作業を引き渡す</td><td>「このスタックトレースをモバイルアプリプロジェクトに送って、修正を頼んで」</td></tr>
+</table></div>
+<p class="note">※Claudeの最新モデルについては<a href="/articles/claude-opus-sonnet-5-6.html">Claude Opus 5.6とSonnet 5.6の解説</a>をご覧ください。</p>
+<h2 id="s5">初回の確認：3つの選択肢を比較</h2>
+<p>あるプロジェクトへ<strong>初めて</strong>メッセージを送るとき、Claudeは送る内容を見せて確認を求めます。選択肢は3つです。</p>
+<div class="table-wrap"><table>
+<tr><th>選択肢</th><th>動き</th><th>向いている場面</th></tr>
+<tr><td>Allow once</td><td>このメッセージだけ送信する</td><td>内容を毎回自分で確かめたいとき</td></tr>
+<tr><td>Always allow</td><td>送信し、以後その2つのプロジェクト間では確認なしで送る</td><td>よく連絡を取り合うプロジェクト同士</td></tr>
+<tr><td>Deny</td><td>送らない</td><td>内容や宛先が意図と違うとき</td></tr>
+</table></div>
+<p class="note">※「向いている場面」は編集部の目安です。迷ったら、まずはAllow onceで内容を確認しながら使うのが安心です。</p>
+<h2 id="s6">止め方：プロジェクト設定でオフにする</h2>
+<p>メッセージのやり取りを止めたい場合は、<strong>claude.ai/code</strong>または<strong>デスクトップアプリ</strong>で、<strong>Project settings &gt; General</strong>にある<strong>「Let this project and other projects message each other」</strong>をオフにします。この設定は<strong>デフォルトでオン</strong>です。オフにすると、それまでに選んだ<strong>Always allowの許可も消去</strong>されます。</p>
+<h2 id="s7">向いている人・注意点</h2>
+<p><strong>向いている人</strong><br>
+・API・ドキュメント・アプリなど、関連する作業を複数のプロジェクトに分けて進めている人<br>
+・あるプロジェクトで決まったことを、別のプロジェクトに手作業で書き写していた人<br>
+・バグ報告などを担当プロジェクトにそのまま引き渡したい人</p>
+<p><strong>注意点</strong><br>
+・<strong>ベータ版</strong>です。仕様が変わる場合があるため、公式ドキュメントで最新情報を確認してください<br>
+・<strong>Team／Enterpriseが対象とは公式に明示されていません</strong>（公式ドキュメントが挙げる対象はPro／Max／Ultraのみ）<br>
+・<strong>スレッドは1つのプロジェクトに属し</strong>、別のプロジェクトへ移動・コピーはできません<br>
+・<strong>2つのプロジェクトを1つに統合することはできません</strong>。メッセージはあくまで「連絡」の手段です</p>
+<p>Claudeのほかの新機能では、文章から3Dモデルを作れる<a href="/articles/claude-3d-builds.html">Claude 3D Buildsの解説</a>もあります。まずは無料でAIを試したい人は<a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a>もどうぞ。</p>
+<p>公式情報は<a href="https://claude.com/changelog" target="_blank" rel="noopener">Anthropic公式Changelog（2026年12月22日「Projects can now message each other」）</a>と<a href="https://code.claude.com/docs/en/claude-projects" target="_blank" rel="noopener">公式ドキュメント「Claude Projects」</a>で確認できます。</p>
+<h2 id="s8">よくある質問</h2>
+<div class="qa"><p class="q"><span>Q</span><span class="t">無料で使えますか？</span></p><p class="a"><span>A</span><span class="t">いいえ。プロジェクト間メッセージはPro／Max／Ultraプラン向けのベータで、無料プラン（Free）は対象外です。</span></p></div>
+<div class="qa"><p class="q"><span>Q</span><span class="t">追加料金はかかりますか？</span></p><p class="a"><span>A</span><span class="t">メッセージ機能単体の料金は公式に明示されていません。必要なのはプラン料金（Pro月20ドル、年払い換算 月17ドル／Max月100ドルから／Ultra月200ドル）です。日本円価格は公式未公表です。</span></p></div>
+<div class="qa"><p class="q"><span>Q</span><span class="t">メッセージのやり取りを止めるには？</span></p><p class="a"><span>A</span><span class="t">claude.ai/codeまたはデスクトップアプリで、Project settings &gt; Generalの「Let this project and other projects message each other」をオフにします。オフにすると、Always allowで許可していた設定も消去されます。</span></p></div>
+
+<p class="note">※料金・仕様は各公式サイトで確認した情報（2026-12-25時点）です。最新情報は公式サイトをご確認ください。</p>
+<div class="policy"><b>AIつかい方ナビの編集方針</b><br>料金・仕様は各ツールの公式サイトで確認できたものだけを掲載し、確認できない金額は書きません。</div>
+</main>
+<section class="related"><h2>あわせて読みたい</h2><div class="cards">
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/chatgpt-claude-gemini-hikaku.html">ChatGPT・Claude・Gemini比較【2026年版】｜料金は月20ドル前後、違いとおすすめはどれ？</a></h3><p>ChatGPT、Claude、Geminiの料金と違いを公式情報で比較。ChatGPT PlusとClaude Proはどちらも月20ドル、Geminiの有料版はGoogle AI Pro。無料プランの有無、向いている用途、初心者の選び方を表で分かりやすく解説します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/claude-ryoukin.html">Claudeの料金プラン｜無料・Pro月20ドル・Max月100ドル・Ultra月200ドルの違い</a></h3><p>Claudeの料金プランを公式情報で解説。無料プラン、Pro月20ドル（年払い月17ドル相当）、Max月100ドル、Ultra月200ドルの違いを利用量・使える機能の表で比較。日本円価格の注意点と初心者向けの選び方も分かります。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/gemini-ai-pro-ryoukin.html">Geminiの有料プラン『Google AI Pro』とは？料金月19.99ドル・無料版との違い</a></h3><p>Geminiの有料プラン『Google AI Pro』の料金と無料版との違いをGoogle公式情報で解説。月19.99ドル（年払い199.99ドル）でGemini 4 Neon、利用量は無料版の4倍、ストレージ5TB、YouTube Premium Lite付き。AI Plus・AI Ultraとの違いも表で比較します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/copilot-microsoft365-premium.html">Copilot Proは終了｜後継Microsoft 365 Premiumの料金月19.99ドルと無料Copilotの違い</a></h3><p>Copilot Proは新規購入できなくなり、既存契約も2026年8月1日でサポート終了。後継として案内されるMicrosoft 365 Premium（月19.99ドル・年199.99ドル）の内容を、Personal月9.99ドル・Family月12.99ドル、無料のCopilotとの違いと合わせてMicrosoft公式情報で比較します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/claude-outlook.html">Claude for Outlookとは？使い方と料金｜有料プラン全般で正式版になりメール要約・返信下書きができる</a></h3><p>AnthropicのOutlook向けアドイン「Claude for Outlook」がパブリックベータを終了し正式版に。未読メールの仕分け、長いスレッドの要約、自分の文体での返信下書き（自動送信なし）ができます。対象はPro・Max・Team・Enterpriseの有料プランで無料プランは対象外。対応環境・始め方・料金を公式情報で解説します。</p></div></article>
+<article class="acard"><div class="thumb" style="background:linear-gradient(135deg,#c2410c,#be185d)" aria-hidden="true">3大AI比較</div><div class="bd"><a class="tag" style="--c:#c2410c" href="/#cat-hikaku">定番AI比較</a><h3><a href="/articles/gemini-helium.html">Gemini Heliumとは？料金は入力100万トークン1.5ドル｜出力トークン40％減の高速モデル</a></h3><p>Googleの新しい高速・効率モデルGemini Heliumを解説。API料金は入力100万トークン1.5ドル・出力7.5ドル、コンテキストは100万トークン。前モデルGemini Hydrogenより出力トークンを40％超削減。使える場所、向いている人、比較表を公式情報でまとめます。</p></div></article>
+</div></section>
+</div>
+<footer><div class="container"><div class="fgrid">
+<div><b>AIつかい方ナビ</b><p style="margin:8px 0 0">AIツールの使い方・料金・比較を、公式サイトで確認した情報だけで初心者向けに解説するサイトです。</p><p style="margin:10px 0 0;font-size:.8rem">当サイトはアフィリエイト広告（もしもアフィリエイト・A8.net）およびGoogle AdSenseを利用しています。</p></div>
+<div><b>カテゴリ</b><ul><li><a href="/#cat-chatgpt">ChatGPT入門</a></li><li><a href="/#cat-gijiroku">議事録AI比較</a></li><li><a href="/#cat-gazou">画像生成AI比較</a></li><li><a href="/#cat-muryou">無料AIまとめ</a></li><li><a href="/#cat-hikaku">定番AI比較</a></li><li><a href="/#cat-agent">話題のAIエージェント</a></li><li><a href="/#cat-slide">AIスライド作成</a></li><li><a href="/#cat-writing">AIライティング</a></li><li><a href="/#cat-search">AI検索</a></li><li><a href="/#cat-music">AI音楽生成</a></li><li><a href="/#cat-video">AI動画生成</a></li></ul></div>
+<div><b>人気の記事</b><ul><li><a href="/articles/chatgpt-hajimekata.html">ChatGPTの始め方と料金プラン</a></li><li><a href="/articles/muryou-ai-matome.html">無料で使えるAIツールまとめ</a></li><li><a href="/articles/muse-shokai.html">Museとは？ChatGPTとの違い・始め方と招待コード</a></li></ul></div>
+</div><p class="copy">© 2026 AIつかい方ナビ</p></div></footer>
+</body></html>
